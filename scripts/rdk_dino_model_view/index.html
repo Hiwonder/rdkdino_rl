@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>RDK Dino 模型查看器</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <h1>RDK Dino<span>模型查看器</span></h1>
+    <span class="snapshot-meta">HOME 姿态 <span aria-hidden="true">/</span> 世界坐标</span>
+  </header>
+  <main class="workspace">
+    <section class="view" aria-label="模型视图">
+      <div class="toolbar">
+        <div class="control">
+          <span id="mode-label">显示</span>
+          <div class="segments" role="group" aria-labelledby="mode-label">
+            <button type="button" data-mode="visual" aria-pressed="false" disabled>外观</button>
+            <button type="button" data-mode="collision" aria-pressed="false" disabled>碰撞</button>
+            <button type="button" data-mode="overlay" aria-pressed="true" disabled>叠加</button>
+          </div>
+        </div>
+        <div class="control">
+          <span id="profile-label">接触配置</span>
+          <div class="segments" role="group" aria-labelledby="profile-label">
+            <button type="button" data-profile="walk" aria-pressed="false" disabled>行走</button>
+            <button type="button" data-profile="ground" aria-pressed="true" disabled>地面</button>
+            <button type="button" data-profile="full" aria-pressed="false" disabled>全部</button>
+          </div>
+        </div>
+        <div class="control pick-control" id="pick-control">
+          <span id="pick-label">优先点选</span>
+          <div class="segments" role="group" aria-labelledby="pick-label">
+            <button type="button" data-pick="visual" aria-pressed="true" disabled>外观</button>
+            <button type="button" data-pick="collision" aria-pressed="false" disabled>碰撞</button>
+          </div>
+        </div>
+        <div class="control">
+          <span id="com-label">质心</span>
+          <div class="segments" role="group" aria-labelledby="com-label">
+            <button type="button" data-com-mode="off" aria-pressed="false" disabled>隐藏</button>
+            <button type="button" data-com-mode="overview" aria-pressed="true" disabled>整机</button>
+            <button type="button" data-com-mode="bodies" aria-pressed="false" disabled>刚体</button>
+            <button type="button" data-com-mode="parts" aria-pressed="false" disabled>器件</button>
+          </div>
+        </div>
+      </div>
+      <div class="stage" id="stage">
+        <div class="viewport" id="viewport" data-model-name="RDK Dino"></div>
+        <section class="mass-summary" id="mass-summary" aria-label="整机质量与质心" hidden>
+          <div>整机质量 <strong id="robot-mass"></strong></div>
+          <p>质心 <span id="robot-com" class="technical"></span></p>
+        </section>
+        <div class="view-actions">
+          <button type="button" id="fit-all" disabled>复位视角</button>
+        </div>
+        <div class="stage-status" id="stage-status" role="status">正在载入模型…</div>
+        <div class="legend" id="legend" hidden>
+          <span><i class="dot visual"></i>外观</span>
+          <span><i class="dot floor"></i>可触地</span>
+          <span><i class="dot self"></i>仅自碰撞</span>
+          <span><i class="dot selected"></i>已选中</span>
+          <span id="legend-com-robot" hidden><i class="dot com-robot"></i>整机质心</span>
+          <span id="legend-com-bodies" hidden><i class="dot com-body"></i>刚体质心</span>
+          <span id="legend-com-parts" hidden><i class="dot com-part"></i>器件质心</span>
+        </div>
+      </div>
+      <footer class="view-footer">
+        <span>拖动旋转 · 右键拖动平移 · 滚轮缩放</span>
+        <span id="count" role="status"></span>
+      </footer>
+    </section>
+    <aside class="inspector" aria-label="结构件检查">
+      <div class="inspector-header">
+        <h2>结构件</h2>
+        <input type="search" id="search" placeholder="搜索名称、部位或编号" aria-label="搜索结构件" autocomplete="off" spellcheck="false" disabled>
+      </div>
+      <div class="part-list" id="part-list" aria-label="结构件列表"></div>
+      <section class="selection" aria-label="当前选择">
+        <p id="selection-empty">点选模型或列表中的构件。</p>
+        <div id="selection-details" hidden>
+          <div class="selection-heading">
+            <div>
+              <span id="selection-role" class="selection-role"></span>
+              <h3 id="selection-title" aria-live="polite"></h3>
+            </div>
+            <button type="button" id="clear" title="取消选择 (Esc)">取消</button>
+          </div>
+          <dl>
+            <dt>部位</dt><dd id="selection-body"></dd>
+            <dt>几何编号</dt><dd id="selection-name" class="technical"></dd>
+            <dt id="selection-mass-label">器件质量</dt><dd id="selection-mass" class="mass-value"></dd>
+            <dt id="selection-com-label">器件质心</dt><dd id="selection-com" class="technical"></dd>
+            <dt>网格</dt><dd id="selection-size"></dd>
+          </dl>
+          <div class="selection-actions">
+            <button type="button" id="focus">聚焦</button>
+            <button type="button" id="isolate" aria-pressed="false">仅显示选中件</button>
+          </div>
+        </div>
+      </section>
+    </aside>
+  </main>
+</body>
+</html>

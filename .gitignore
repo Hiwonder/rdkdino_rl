@@ -1,0 +1,48 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.python-version
+# uv.lock
+
+
+
+# Virtual environments
+.venv
+
+# Logs and databases
+wandb
+logs
+agents
+
+*.pch
+nohup.out
+*.onnx
+beyondmimic_motions/
+artifacts/
+*.npz
+
+src/mjlab_microduck/robot/microduck.bak/*
+src/mjlab_microduck/robot/microduck_test/*
+data/
+*.pt
+
+# RDK_Dino 的教师模型、关节限位和续训基线随任务配方一起分发。
+!/src/mjlab_microduck/rdk_dino/teachers/*.onnx
+!/src/mjlab_microduck/rdk_dino/robot/rdk_dino/display/joint_limit_display.npz
+!/training/rdk_dino/checkpoints/*/*.pt
+!/training/rdk_dino/policies/*.onnx
+!/training/rdk_dino_stand_com/checkpoints/*/*.pt
+!/training/rdk_dino_stand_com/policies/*.onnx
+
+claude_experiments/
+
+backup_onnx/
+
+
+logdir/.claude/
+logdir/
+logdir/.claude/worktrees/

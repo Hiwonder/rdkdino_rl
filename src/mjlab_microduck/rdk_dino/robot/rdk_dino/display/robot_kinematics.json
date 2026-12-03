@@ -1,0 +1,3576 @@
+{
+  "bodies": [
+    {
+      "geometries": [
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_trunk_base__01",
+          "name": "trunk_base_full_0_servo_collision",
+          "position": [
+            -0.0053872758036771955,
+            -0.017497529702904472,
+            0.015328517796170863
+          ],
+          "quaternion": [
+            0.7038190333373634,
+            -0.06810850396286824,
+            -0.06810850396286824,
+            0.7038190333373634
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_trunk_base__02",
+          "name": "trunk_base_full_1_servo_collision",
+          "position": [
+            -0.005387275463187346,
+            0.01750249639623161,
+            0.01532851732567884
+          ],
+          "quaternion": [
+            0.703819028325846,
+            -0.06810855575082073,
+            -0.06810855575082073,
+            0.703819028325846
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_battery_cell",
+          "name": "battery_cell_self_collision",
+          "position": [
+            -0.04827419126309837,
+            -3.709787631407651e-05,
+            -0.001473029610756876
+          ],
+          "quaternion": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_board_mount",
+          "name": "board_mount_self_collision",
+          "position": [
+            -0.029734513459761153,
+            -2.026307156194506e-05,
+            0.004083979432005183
+          ],
+          "quaternion": [
+            0.9997528094860317,
+            0.0,
+            0.022233306654350346,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_power_board",
+          "name": "power_board_self_collision",
+          "position": [
+            -0.03434200312340042,
+            0.0013407425452112917,
+            0.014122161223959552
+          ],
+          "quaternion": [
+            0.7388481195521666,
+            0.6666397039295922,
+            0.08677646061013153,
+            -0.046527489324834
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_trunk_base__03",
+          "name": "trunk_base_self_collision_0",
+          "position": [
+            -0.00265556046784335,
+            -2.525285539727528e-05,
+            0.0003639689855388593
+          ],
+          "quaternion": [
+            0.5131601495311512,
+            0.5089474445278811,
+            -0.489604587490055,
+            0.4877771084731245
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_trunk_base__06",
+          "name": "trunk_base_ground_collision",
+          "position": [
+            -0.051229607264859305,
+            -8.438544339835982e-06,
+            0.003361477961434071
+          ],
+          "quaternion": [
+            0.9999822202367706,
+            -7.720733142200108e-05,
+            -0.005962074073439535,
+            8.319921336930732e-05
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_trunk_base__07",
+          "name": "trunk_base_self_collision_3",
+          "position": [
+            -0.0036190515766707544,
+            -0.00022569423255986034,
+            0.02748095256094179
+          ],
+          "quaternion": [
+            0.006871505297663116,
+            0.5152260318962583,
+            -0.011429042946778656,
+            0.8569505793502359
+          ]
+        },
+        {
+          "appearance_rgba": [
+            1,
+            0.819607843,
+            0,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_trunk_base_01",
+          "name": "visual_p_trunk_base_01",
+          "position": [
+            -0.0023372591307012553,
+            1.2198813969107384e-05,
+            0.0008249738838804698
+          ],
+          "quaternion": [
+            0.5214270253853867,
+            0.5214270253853867,
+            -0.47761266440259803,
+            0.47761266440259803
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.062745098,
+            0.211764706,
+            0.407843137,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_trunk_base_02",
+          "name": "visual_p_trunk_base_02",
+          "position": [
+            -0.02531912761264219,
+            -0.020790656155720774,
+            0.03231381945222405
+          ],
+          "quaternion": [
+            0.4518883858233812,
+            0.6027054597249467,
+            0.4328360897574313,
+            0.49517263149247165
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.062745098,
+            0.211764706,
+            0.407843137,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_wm_right_hand",
+          "name": "visual_wm_right_hand",
+          "position": [
+            0.01984826071465567,
+            -0.04981333186041241,
+            0.040068990261250964
+          ],
+          "quaternion": [
+            -0.07636300897844583,
+            0.5707085290178319,
+            -0.44585187194992726,
+            0.6853295368250302
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.062745098,
+            0.211764706,
+            0.407843137,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_trunk_base_03",
+          "name": "visual_p_trunk_base_03",
+          "position": [
+            -0.02537608047588505,
+            0.021258685044114576,
+            0.03233802593502892
+          ],
+          "quaternion": [
+            0.49422788719081445,
+            0.43107190256309236,
+            0.6039664666685688,
+            0.4529241851385581
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.062745098,
+            0.211764706,
+            0.407843137,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_wm_left_hand",
+          "name": "visual_wm_left_hand",
+          "position": [
+            0.019830930182240587,
+            0.04980742997301623,
+            0.04006791976114622
+          ],
+          "quaternion": [
+            0.07657156548125504,
+            0.5705997659837635,
+            0.44608910249939543,
+            0.6852424498309428
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_trunk_base_04",
+          "name": "visual_p_trunk_base_04",
+          "position": [
+            -0.005407426072542664,
+            -0.01748628054702407,
+            0.015205729782691479
+          ],
+          "quaternion": [
+            0.7042056190098193,
+            -0.06398785943441034,
+            -0.06398785943441034,
+            0.7042056190098193
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_trunk_base_05",
+          "name": "visual_p_trunk_base_05",
+          "position": [
+            -0.005446172484660947,
+            0.017521758529361088,
+            0.015199814579426334
+          ],
+          "quaternion": [
+            0.7041114687149463,
+            -0.06501568752295032,
+            -0.06501568752295032,
+            0.7041114687149463
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_trunk_base_06",
+          "name": "visual_p_trunk_base_06",
+          "position": [
+            -0.0482713399607826,
+            -2.7056336941656305e-05,
+            -0.0014787278350616077
+          ],
+          "quaternion": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_trunk_base_07",
+          "name": "visual_p_trunk_base_07",
+          "position": [
+            -0.0512272883650687,
+            8.412415630580129e-06,
+            0.003359717106283982
+          ],
+          "quaternion": [
+            0.9999819140848588,
+            -0.00010739010008269819,
+            -0.0060128725710571545,
+            7.303418939047457e-05
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_trunk_base_08",
+          "name": "visual_p_trunk_base_08",
+          "position": [
+            -0.0366983358438277,
+            -6.8625494213677414e-06,
+            0.016621960842012517
+          ],
+          "quaternion": [
+            0.707106781186548,
+            0.707106781186548,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_trunk_base_09",
+          "name": "visual_p_trunk_base_09",
+          "position": [
+            -0.029731752979153925,
+            -4.780792421265719e-06,
+            0.004070760708808344
+          ],
+          "quaternion": [
+            0.9997522215614674,
+            -0.00011767328496965414,
+            0.022259416637556845,
+            2.6199878537488637e-06
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_trunk_base_10",
+          "name": "visual_p_trunk_base_10",
+          "position": [
+            -0.0036150914312059012,
+            -0.0002148350965372731,
+            0.027476028528005507
+          ],
+          "quaternion": [
+            0.007082162033302919,
+            0.5153124198264153,
+            -0.011776641237074892,
+            0.8568922124017442
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_trunk_base_11",
+          "name": "visual_p_trunk_base_11",
+          "position": [
+            -0.034340350171135375,
+            0.0013498360732502918,
+            0.014117805992904329
+          ],
+          "quaternion": [
+            0.737135868219299,
+            0.6685151555667994,
+            0.08676650360976144,
+            -0.046795004150195676
+          ]
+        },
+        {
+          "appearance_rgba": [
+            1,
+            0.62396,
+            0.022174,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_wm_right_finger_01",
+          "name": "visual_wm_right_finger_01",
+          "position": [
+            0.03831432773620598,
+            -0.058733429715789064,
+            0.041387662716412955
+          ],
+          "quaternion": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": [
+            1,
+            0.62396,
+            0.022174,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_wm_right_finger_02",
+          "name": "visual_wm_right_finger_02",
+          "position": [
+            0.03483693448855056,
+            -0.05054835832513231,
+            0.047899142610487826
+          ],
+          "quaternion": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": [
+            1,
+            0.62396,
+            0.022174,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_wm_right_finger_03",
+          "name": "visual_wm_right_finger_03",
+          "position": [
+            0.032669466569746064,
+            -0.04704870177457139,
+            0.03833704539847352
+          ],
+          "quaternion": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": [
+            1,
+            0.62396,
+            0.022174,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_wm_left_finger_01",
+          "name": "visual_wm_left_finger_01",
+          "position": [
+            0.03831527359369189,
+            0.058720870192767144,
+            0.04138961356514474
+          ],
+          "quaternion": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": [
+            1,
+            0.62396,
+            0.022174,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_wm_left_finger_02",
+          "name": "visual_wm_left_finger_02",
+          "position": [
+            0.03483627778643922,
+            0.05053347327997196,
+            0.04789756178846853
+          ],
+          "quaternion": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": [
+            1,
+            0.62396,
+            0.022174,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_wm_left_finger_03",
+          "name": "visual_wm_left_finger_03",
+          "position": [
+            0.03267109534512745,
+            0.047036193961165304,
+            0.03832122061190014
+          ],
+          "quaternion": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": [
+            1,
+            0.62396,
+            0.022174,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_wm_right_shoulder_ring",
+          "name": "visual_wm_right_shoulder_ring",
+          "position": [
+            0.008857068161034968,
+            -0.040465880241754196,
+            0.04203728522941489
+          ],
+          "quaternion": [
+            0.707106781186548,
+            0.0,
+            0.0,
+            0.707106781186548
+          ]
+        },
+        {
+          "appearance_rgba": [
+            1,
+            0.62396,
+            0.022174,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_wm_left_shoulder_ring",
+          "name": "visual_wm_left_shoulder_ring",
+          "position": [
+            0.008858494775530239,
+            0.040451867222640214,
+            0.042037680207586255
+          ],
+          "quaternion": [
+            0.707106781186548,
+            0.0,
+            0.0,
+            0.707106781186548
+          ]
+        },
+        {
+          "appearance_rgba": [
+            1,
+            0.62396,
+            0.022174,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_wm_back_horn",
+          "name": "visual_wm_back_horn",
+          "position": [
+            -0.038258502913019375,
+            1.553884128672022e-05,
+            0.06382563877000157
+          ],
+          "quaternion": [
+            0.5776984126326284,
+            0.40775549541574874,
+            0.40775549541574874,
+            0.5776984126326284
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_trunk_shell_left_rear",
+          "name": "trunk_shell_left_rear_collision",
+          "position": [
+            -0.08069668602629955,
+            0.00833287117273071,
+            0.033475687130818554
+          ],
+          "quaternion": [
+            0.3335860589410065,
+            0.5275088109041395,
+            0.6739723600185383,
+            0.39524176604927835
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_trunk_shell_left_middle",
+          "name": "trunk_shell_left_middle_collision",
+          "position": [
+            -0.039546420156591926,
+            0.018528093989442794,
+            0.035682505236095105
+          ],
+          "quaternion": [
+            0.42339589937742006,
+            0.327282463406832,
+            0.2688822171497384,
+            0.8008273564491817
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_trunk_shell_left_front",
+          "name": "trunk_shell_left_front_collision",
+          "position": [
+            0.00957584134469615,
+            0.021851852654183483,
+            0.029081118965594687
+          ],
+          "quaternion": [
+            0.7845082591320606,
+            -0.2846649217652095,
+            -0.08054206061031431,
+            0.5450005964608083
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_trunk_shell_right_rear",
+          "name": "trunk_shell_right_rear_collision",
+          "position": [
+            -0.08065899518687022,
+            -0.0083924905092928,
+            0.033427338910866224
+          ],
+          "quaternion": [
+            0.3948860481453958,
+            0.6752236125082605,
+            0.527658592559942,
+            0.3312317795578659
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_trunk_shell_right_middle",
+          "name": "trunk_shell_right_middle_collision",
+          "position": [
+            -0.03946349408178288,
+            -0.018475381156199313,
+            0.035672434507376956
+          ],
+          "quaternion": [
+            0.7994180754455955,
+            0.2681235506674462,
+            0.33011587295333533,
+            0.42433950164061085
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_trunk_shell_right_front",
+          "name": "trunk_shell_right_front_collision",
+          "position": [
+            0.009563798266854212,
+            -0.021889528462697046,
+            0.029104617742706968
+          ],
+          "quaternion": [
+            0.5368285680243277,
+            -0.08517541616795905,
+            -0.28557989499287734,
+            0.7893062527368089
+          ]
+        }
+      ],
+      "joint": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "name": "root_freejoint",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "qpos_address": 0,
+        "qpos_addresses": [
+          0
+        ],
+        "reference": 0.0,
+        "type": "free"
+      },
+      "name": "trunk_base",
+      "parent": null,
+      "position": [
+        0.0,
+        0.0,
+        0.115154452338
+      ],
+      "quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "geometries": [],
+      "joint": null,
+      "name": "imu",
+      "parent": "trunk_base",
+      "position": [
+        -0.0342743208314,
+        1.92804867531e-06,
+        -0.003127230131
+      ],
+      "quaternion": [
+        0.7071067811880476,
+        0.0,
+        -0.7071067811850477,
+        0.0
+      ]
+    },
+    {
+      "geometries": [],
+      "joint": null,
+      "name": "rear_module",
+      "parent": "trunk_base",
+      "position": [
+        -0.0455853361077,
+        0.000232206451533,
+        0.00131213597452
+      ],
+      "quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "geometries": [
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_left_hip_yaw__01",
+          "name": "left_hip_yaw_full_0_servo_collision",
+          "position": [
+            0.00010531712408982293,
+            1.4136871886874146e-08,
+            -0.016882016331206756
+          ],
+          "quaternion": [
+            0.5028878200338605,
+            0.4970954037824055,
+            0.4970954037824055,
+            0.5028878200338605
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_left_hip_yaw__02",
+          "name": "left_hip_yaw_full_1_collision",
+          "position": [
+            1.5782334079579686e-10,
+            -7.485047673293823e-09,
+            -0.006149559244405908
+          ],
+          "quaternion": [
+            0.0,
+            0.7071067811865489,
+            0.0,
+            0.7071067811865489
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_left_hip_yaw_01",
+          "name": "visual_p_left_hip_yaw_01",
+          "position": [
+            0.00019592009837259973,
+            -2.5416657135375447e-06,
+            -0.016887646230495518
+          ],
+          "quaternion": [
+            0.5020034193246314,
+            0.49798852093836427,
+            0.49798852093836427,
+            0.5020034193246314
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_left_hip_yaw_02",
+          "name": "visual_p_left_hip_yaw_02",
+          "position": [
+            4.914397119330596e-06,
+            -8.658349858481385e-07,
+            0.0007744762324433951
+          ],
+          "quaternion": [
+            0.5000000000000007,
+            0.5000000000000007,
+            -0.5000000000000007,
+            0.5000000000000007
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_left_hip_yaw_03",
+          "name": "visual_p_left_hip_yaw_03",
+          "position": [
+            4.2617887851590566e-06,
+            -4.539512867521441e-06,
+            -0.006143885836645501
+          ],
+          "quaternion": [
+            0.0,
+            0.7071067811865489,
+            0.0,
+            0.7071067811865489
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_left_hip_yaw_04",
+          "name": "visual_p_left_hip_yaw_04",
+          "position": [
+            4.982509927560203e-06,
+            -8.087699881329654e-07,
+            -0.0010045237750691608
+          ],
+          "quaternion": [
+            0.5000000000000007,
+            0.5000000000000007,
+            -0.5000000000000007,
+            0.5000000000000007
+          ]
+        }
+      ],
+      "joint": {
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "name": "left_hip_yaw",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "qpos_address": 7,
+        "qpos_addresses": [
+          7
+        ],
+        "reference": 0.0,
+        "type": "hinge"
+      },
+      "name": "left_hip_yaw",
+      "parent": "trunk_base",
+      "position": [
+        0.0,
+        0.017502488,
+        -0.00380633732
+      ],
+      "quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "geometries": [
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_left_hip_roll__01",
+          "name": "left_hip_roll_ground_collision",
+          "position": [
+            -4.633083699011948e-05,
+            0.011787477903489727,
+            -1.5615588311327124e-07
+          ],
+          "quaternion": [
+            -0.001995598827822853,
+            0.7071039651885149,
+            0.001995598827822853,
+            0.7071039651885149
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_left_hip_roll__02",
+          "name": "left_hip_roll_full_1_collision",
+          "position": [
+            0.013613217985467354,
+            0.03857525255710582,
+            -4.386831611128901e-06
+          ],
+          "quaternion": [
+            0.7006194492919895,
+            0.7006194492919895,
+            0.09556352480831865,
+            0.09556352480831865
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_left_hip_roll_01",
+          "name": "visual_p_left_hip_roll_01",
+          "position": [
+            0.013619768712317048,
+            0.03842610685487115,
+            -0.00336332438804267
+          ],
+          "quaternion": [
+            0.730472321663258,
+            0.6694445218205909,
+            0.09931163082188846,
+            0.09160469131976001
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_left_hip_roll_02",
+          "name": "visual_p_left_hip_roll_02",
+          "position": [
+            -4.854427804215277e-05,
+            0.011747965034710208,
+            -0.001029851209490434
+          ],
+          "quaternion": [
+            0.028441500289590305,
+            0.7065345575846091,
+            0.03247521148038229,
+            0.7063606448828434
+          ]
+        }
+      ],
+      "joint": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "name": "left_hip_roll",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "qpos_address": 8,
+        "qpos_addresses": [
+          8
+        ],
+        "reference": 0.0,
+        "type": "hinge"
+      },
+      "name": "left_hip_roll",
+      "parent": "left_hip_yaw",
+      "position": [
+        0.000162453,
+        0.0,
+        -0.0118174
+      ],
+      "quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "geometries": [
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_left_hip_pitch__01",
+          "name": "left_hip_pitch_full_0_servo_collision",
+          "position": [
+            -0.005064618976378542,
+            6.759215920621192e-05,
+            -3.570512006233124e-08
+          ],
+          "quaternion": [
+            0.4970899727104099,
+            0.5028931884911202,
+            -0.4970899727104099,
+            0.5028931884911202
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_left_hip_pitch__02",
+          "name": "left_hip_pitch_full_1_servo_collision",
+          "position": [
+            -0.03578288902185761,
+            6.765362325912366e-05,
+            -0.016939793725851908
+          ],
+          "quaternion": [
+            0.7029981940735283,
+            0.71119163319696,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_left_hip_pitch__03",
+          "name": "left_hip_pitch_full_2_collision",
+          "position": [
+            -0.0243458169471477,
+            0.011305880204666831,
+            -0.005479261539488002
+          ],
+          "quaternion": [
+            0.6033404708119098,
+            0.36875503560014533,
+            0.36875503560014533,
+            0.6033404708119098
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_left_hip_pitch__04",
+          "name": "left_hip_pitch_full_3_collision",
+          "position": [
+            -0.024345742825228747,
+            -0.01123417283307389,
+            -0.005479235579772977
+          ],
+          "quaternion": [
+            0.6033402673219393,
+            0.36875536854111307,
+            0.36875536854111307,
+            0.6033402673219393
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_left_hip_pitch__05",
+          "name": "left_hip_pitch_full_4_collision",
+          "position": [
+            -0.0268369245453506,
+            0.013801486453460226,
+            -0.0028694042440376754
+          ],
+          "quaternion": [
+            0.2713059544688105,
+            0.5132183191680895,
+            0.35163719288728135,
+            0.7344054197229245
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_left_hip_pitch_01",
+          "name": "visual_p_left_hip_pitch_01",
+          "position": [
+            -0.004997184379576649,
+            8.440643486720264e-06,
+            -0.0008830836585524962
+          ],
+          "quaternion": [
+            0.45262648192331845,
+            0.45578810193814784,
+            -0.5404929242121281,
+            0.5433726832202426
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_left_hip_pitch_02",
+          "name": "visual_p_left_hip_pitch_02",
+          "position": [
+            -0.03230472138062021,
+            9.726520210283106e-06,
+            -0.022894663141073752
+          ],
+          "quaternion": [
+            0.7027951428850895,
+            0.7059008711190146,
+            -0.06224399406089996,
+            0.06251905704576013
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_left_hip_pitch_03",
+          "name": "visual_p_left_hip_pitch_03",
+          "position": [
+            -0.023025933013129007,
+            -0.011216801243674555,
+            -0.009625100981736778
+          ],
+          "quaternion": [
+            0.6332220588776706,
+            0.314690044568819,
+            0.314690044568819,
+            0.6332220588776706
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_left_hip_pitch_04",
+          "name": "visual_p_left_hip_pitch_04",
+          "position": [
+            -0.023025431808931414,
+            0.011323263026773703,
+            -0.009623428146858215
+          ],
+          "quaternion": [
+            0.6331928025921063,
+            0.3147489074572862,
+            0.3147489074572862,
+            0.6331928025921063
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.062745098,
+            0.211764706,
+            0.407843137,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_left_hip_pitch_05",
+          "name": "visual_p_left_hip_pitch_05",
+          "position": [
+            -0.02339523671870234,
+            0.013570318888311164,
+            -0.00607283319942222
+          ],
+          "quaternion": [
+            0.31561380217761675,
+            0.4834429486584861,
+            0.3423361972277729,
+            0.7412670040781568
+          ]
+        }
+      ],
+      "joint": {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "name": "left_hip_pitch",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "qpos_address": 9,
+        "qpos_addresses": [
+          9
+        ],
+        "reference": 0.0,
+        "type": "hinge"
+      },
+      "name": "left_hip_pitch",
+      "parent": "left_hip_roll",
+      "position": [
+        0.0,
+        0.037537648,
+        0.0
+      ],
+      "quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "geometries": [
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_left_knee__01",
+          "name": "left_knee_full_0_servo_collision",
+          "position": [
+            4.55870695033757e-09,
+            -0.008045277462349938,
+            -0.03699240443376469
+          ],
+          "quaternion": [
+            0.7198166711078342,
+            0.6941642168790016,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_left_knee__02",
+          "name": "left_knee_full_1_collision",
+          "position": [
+            7.173554759966165e-08,
+            -0.00792549272587697,
+            -0.02308541472649484
+          ],
+          "quaternion": [
+            0.0,
+            0.7071067811865489,
+            0.0,
+            0.7071067811865489
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_left_knee__03",
+          "name": "left_knee_self_collision_0",
+          "position": [
+            8.731510676776522e-09,
+            -0.0038935582359171965,
+            -0.011880109538771383
+          ],
+          "quaternion": [
+            0.4705144670414968,
+            0.527841014231234,
+            -0.527841014231234,
+            0.4705144670414968
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_left_knee_01",
+          "name": "visual_p_left_knee_01",
+          "position": [
+            0.006420088561935787,
+            -0.00814504813130084,
+            -0.03638469088181515
+          ],
+          "quaternion": [
+            0.7086801471908876,
+            0.7001108509262416,
+            -0.062088280976461616,
+            0.06133751509659484
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_left_knee_02",
+          "name": "visual_p_left_knee_02",
+          "position": [
+            0.003999787147243632,
+            -0.00808475989588059,
+            -0.02273232986088547
+          ],
+          "quaternion": [
+            0.0,
+            0.642750619041699,
+            0.0,
+            0.7660754804335647
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_left_knee_03",
+          "name": "visual_p_left_knee_03",
+          "position": [
+            0.0020682290375299956,
+            -0.004053226554886601,
+            -0.011703283965372695
+          ],
+          "quaternion": [
+            0.42243039872721555,
+            0.48427503626809987,
+            -0.5671758054565834,
+            0.5151134371993943
+          ]
+        }
+      ],
+      "joint": {
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "name": "left_knee",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "qpos_address": 10,
+        "qpos_addresses": [
+          10
+        ],
+        "reference": 0.0,
+        "type": "hinge"
+      },
+      "name": "left_knee",
+      "parent": "left_hip_pitch",
+      "position": [
+        -0.035782862,
+        0.00281,
+        -0.022004439
+      ],
+      "quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "geometries": [
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_left_ankle__02",
+          "name": "left_ankle_full_1_collision",
+          "position": [
+            0.002940907474494337,
+            0.00022175650304119,
+            -0.008983165242131504
+          ],
+          "quaternion": [
+            0.5291091143304412,
+            0.5291091143304412,
+            -0.4690879929527694,
+            0.4690879929527694
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_left_foot_upper",
+          "name": "left_foot_upper_collision",
+          "position": [
+            0.00060417552326325,
+            0.0001574549730125417,
+            -0.0007658085684588169
+          ],
+          "quaternion": [
+            0.523807220458322,
+            0.508671900148836,
+            -0.4883633726854168,
+            0.4778913161107103
+          ]
+        },
+        {
+          "appearance_rgba": [
+            1,
+            0.819607843,
+            0,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_left_ankle_01",
+          "name": "visual_p_left_ankle_01",
+          "position": [
+            0.006763448132551995,
+            -0.0008802446373176589,
+            -0.013353835723313282
+          ],
+          "quaternion": [
+            -0.026974477181630208,
+            0.7268482712093498,
+            -0.0183962429772343,
+            0.686021534986391
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.18,
+            0.19,
+            0.2,
+            1.0
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_left_ankle_pad",
+          "name": "visual_p_left_ankle_pad",
+          "position": [
+            0.007000011396910631,
+            0.00011453095655109223,
+            -0.02375529364618261
+          ],
+          "quaternion": [
+            -0.0298807674346111,
+            0.7064751515357923,
+            -0.0298807674346111,
+            0.7064751515357923
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_left_ankle_02",
+          "name": "visual_p_left_ankle_02",
+          "position": [
+            0.002937722348300821,
+            -0.0006299136612577848,
+            -0.008986551067770686
+          ],
+          "quaternion": [
+            0.5283626866931209,
+            0.5298711154658761,
+            -0.46840949299009443,
+            0.46974676069361104
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_wm_left_toe_01",
+          "name": "visual_wm_left_toe_01",
+          "position": [
+            0.03625168103059102,
+            0.015658836076017094,
+            -0.013065614158206616
+          ],
+          "quaternion": [
+            0.707106781186548,
+            0.707106781186548,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_wm_left_toe_02",
+          "name": "visual_wm_left_toe_02",
+          "position": [
+            0.03620007175907751,
+            -0.0007590605255807892,
+            -0.014523670071265265
+          ],
+          "quaternion": [
+            0.707106781186548,
+            0.707106781186548,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_wm_left_toe_03",
+          "name": "visual_wm_left_toe_03",
+          "position": [
+            0.03619951196880679,
+            -0.017664728452406676,
+            -0.016002775732399565
+          ],
+          "quaternion": [
+            0.707106781186548,
+            0.707106781186548,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "joint": {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "name": "left_ankle",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "qpos_address": 11,
+        "qpos_addresses": [
+          11
+        ],
+        "reference": 0.0,
+        "type": "hinge"
+      },
+      "name": "left_ankle",
+      "parent": "left_knee",
+      "position": [
+        0.0,
+        -0.008010064,
+        -0.042000005
+      ],
+      "quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "geometries": [
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_left_ankle__01_padded",
+          "name": "left_foot_collision",
+          "position": [
+            0.005892832866830585,
+            0.0008745330219560243,
+            0.013867037361026404
+          ],
+          "quaternion": [
+            0.034453932005961516,
+            0.7455844488627651,
+            -0.017629962778158016,
+            0.6652863598449771
+          ]
+        }
+      ],
+      "joint": null,
+      "name": "left_foot",
+      "parent": "left_ankle",
+      "position": [
+        -9.94759830064e-17,
+        -2.84217094304e-17,
+        -0.0239267395385
+      ],
+      "quaternion": [
+        0.9991067408002413,
+        0.04225778611711021,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "geometries": [
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_head_pitch__01",
+          "name": "head_pitch_full_0_servo_collision",
+          "position": [
+            -8.09357330246521e-06,
+            -0.00047593392648232337,
+            0.00496567248421052
+          ],
+          "quaternion": [
+            0.7164317889738245,
+            0.6976571448410507,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_head_pitch__02",
+          "name": "head_pitch_full_1_servo_collision",
+          "position": [
+            -8.094224754327156e-06,
+            -0.0004759359980749396,
+            0.04494698132574949
+          ],
+          "quaternion": [
+            0.6976572132652424,
+            0.7164317223427349,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_head_pitch__03",
+          "name": "head_pitch_full_2_collision",
+          "position": [
+            0.003888579612265481,
+            -0.0003835114621272843,
+            0.024957994769643912
+          ],
+          "quaternion": [
+            0.5000000000000007,
+            0.5000000000000007,
+            -0.5000000000000007,
+            0.5000000000000007
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_head_pitch_01",
+          "name": "visual_p_head_pitch_01",
+          "position": [
+            -3.1947685899171124e-07,
+            -0.00027523960335032406,
+            0.005059911531132404
+          ],
+          "quaternion": [
+            0.7086412777590155,
+            0.7055687169108181,
+            0.000404095192739622,
+            0.00040234309741703087
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_head_pitch_02",
+          "name": "visual_p_head_pitch_02",
+          "position": [
+            0.0039004861859046848,
+            -0.00037239129444621146,
+            0.02499369061479577
+          ],
+          "quaternion": [
+            0.5000000000000007,
+            0.5000000000000007,
+            -0.5000000000000007,
+            0.5000000000000007
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_head_pitch_03",
+          "name": "visual_p_head_pitch_03",
+          "position": [
+            1.0201061101378126e-05,
+            -0.0002831304259909937,
+            0.04492819212029235
+          ],
+          "quaternion": [
+            0.7048770688802117,
+            0.7093294846309737,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "joint": {
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "name": "neck_pitch",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "qpos_address": 12,
+        "qpos_addresses": [
+          12
+        ],
+        "reference": 0.0,
+        "type": "hinge"
+      },
+      "name": "head_pitch",
+      "parent": "trunk_base",
+      "position": [
+        0.019989344,
+        0.0,
+        0.03966658
+      ],
+      "quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "geometries": [
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_neck_pitch__01",
+          "name": "neck_pitch_full_0_collision",
+          "position": [
+            -8.047303844813958e-06,
+            -0.0003804325073182475,
+            0.0075182390208343355
+          ],
+          "quaternion": [
+            0.707106781186548,
+            0.707106781186548,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_neck_pitch_01",
+          "name": "visual_p_neck_pitch_01",
+          "position": [
+            5.184477728375324e-07,
+            -0.00036700297300627636,
+            0.007486710468528698
+          ],
+          "quaternion": [
+            0.707106781186548,
+            0.707106781186548,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_neck_pitch_02",
+          "name": "visual_p_neck_pitch_02",
+          "position": [
+            -8.656643331044145e-07,
+            -0.0003673765090491053,
+            0.01786746922880407
+          ],
+          "quaternion": [
+            0.5000000000000007,
+            0.5000000000000007,
+            -0.5000000000000007,
+            0.5000000000000007
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_neck_pitch_03",
+          "name": "visual_p_neck_pitch_03",
+          "position": [
+            -8.656643331052846e-07,
+            -0.0003673877490956525,
+            0.01608846889871779
+          ],
+          "quaternion": [
+            0.5000000000000007,
+            0.5000000000000007,
+            -0.5000000000000007,
+            0.5000000000000007
+          ]
+        }
+      ],
+      "joint": {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "name": "head_pitch",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "qpos_address": 13,
+        "qpos_addresses": [
+          13
+        ],
+        "reference": 0.0,
+        "type": "hinge"
+      },
+      "name": "neck_pitch",
+      "parent": "head_pitch",
+      "position": [
+        0.0,
+        0.0,
+        0.049993328
+      ],
+      "quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "geometries": [
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_head_yaw_01",
+          "name": "visual_p_head_yaw_01",
+          "position": [
+            -3.311458480933563e-06,
+            -0.005569184505909033,
+            0.015538825247484157
+          ],
+          "quaternion": [
+            0.9975920080555967,
+            0.06935550060090773,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": [
+            1,
+            0.819607843,
+            0,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_head_yaw_02",
+          "name": "visual_p_head_yaw_02",
+          "position": [
+            3.192390753974684e-10,
+            -0.0008361176712061874,
+            0.0002915444977556883
+          ],
+          "quaternion": [
+            0.5078754362996178,
+            0.49199851748097184,
+            -0.49199851748097184,
+            0.5078754362996178
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_head_yaw_03",
+          "name": "visual_p_head_yaw_03",
+          "position": [
+            -0.010189708704166557,
+            -0.0036090237266342257,
+            0.022620352855629952
+          ],
+          "quaternion": [
+            0.8491381641702985,
+            0.5198027662174981,
+            0.07728978189701638,
+            -0.052874871124620186
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_head_yaw_04",
+          "name": "visual_p_head_yaw_04",
+          "position": [
+            0.013627820669082592,
+            -0.004552420994547643,
+            0.02380001197309519
+          ],
+          "quaternion": [
+            0.8367816983702469,
+            0.4857108499366979,
+            -0.21034866024138624,
+            0.14012423295430168
+          ]
+        }
+      ],
+      "joint": {
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "name": "head_yaw",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "qpos_address": 14,
+        "qpos_addresses": [
+          14
+        ],
+        "reference": 0.0,
+        "type": "hinge"
+      },
+      "name": "head_yaw",
+      "parent": "neck_pitch",
+      "position": [
+        0.0,
+        0.0,
+        0.02088840532
+      ],
+      "quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "geometries": [
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_head_roll__01",
+          "name": "head_roll_full_tof_collision",
+          "position": [
+            0.05438645670917366,
+            -0.0004675374296104973,
+            0.045746901354360554
+          ],
+          "quaternion": [
+            0.37996377047744523,
+            0.37996377047744523,
+            -0.5963451459721667,
+            0.5963451459721667
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_head_roll__02",
+          "name": "head_bottom_ground_collision",
+          "position": [
+            -0.011499466157569608,
+            -0.0005344120532405841,
+            -0.004761959819866318
+          ],
+          "quaternion": [
+            -0.012095785588294217,
+            0.744187340602894,
+            0.01679700013004587,
+            0.6676501740013472
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_head_roll__03",
+          "name": "head_roll_ground_collision",
+          "position": [
+            0.004640166833339665,
+            -5.349688120026447e-05,
+            0.023959277976197936
+          ],
+          "quaternion": [
+            -3.9651090816161805e-05,
+            0.7624803062674725,
+            2.4930556144997507e-05,
+            0.6470114221252389
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_head_roll__04",
+          "name": "head_roll_full_face_collision",
+          "position": [
+            0.05937714744867403,
+            -0.00041637872990057744,
+            0.01252704724985836
+          ],
+          "quaternion": [
+            0.7071056261952074,
+            0.7071059317611125,
+            -0.001278046589185268,
+            0.0010960238362574988
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_head_roll_01",
+          "name": "visual_p_head_roll_01",
+          "position": [
+            0.04715169091104121,
+            -7.031294181160952e-05,
+            0.017018657779671768
+          ],
+          "quaternion": [
+            0.7059325829536608,
+            0.7059325829536608,
+            -0.04073313545964156,
+            0.04073313545964156
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_head_roll_02",
+          "name": "visual_p_head_roll_02",
+          "position": [
+            0.04213453541927511,
+            -7.061261503187265e-05,
+            0.02053704594707283
+          ],
+          "quaternion": [
+            0.9673076997225653,
+            0.0,
+            -0.2536056270224294,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_head_roll_03",
+          "name": "visual_p_head_roll_03",
+          "position": [
+            0.04172852253217298,
+            -7.492605628966956e-05,
+            0.049798614189768345
+          ],
+          "quaternion": [
+            0.707106781186548,
+            0.707106781186548,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": [
+            1,
+            0.819607843,
+            0,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_head_roll_04",
+          "name": "visual_p_head_roll_04",
+          "position": [
+            0.03941294331349514,
+            -7.09625698860838e-05,
+            0.04654896268465792
+          ],
+          "quaternion": [
+            0.3833780799506412,
+            0.3833780799506412,
+            -0.5941559120410745,
+            0.5941559120410745
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.062745098,
+            0.211764706,
+            0.407843137,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_head_roll_05",
+          "name": "visual_p_head_roll_05",
+          "position": [
+            0.003128832535904309,
+            0.00021601137904614932,
+            0.02970144364512493
+          ],
+          "quaternion": [
+            0.5258537153144405,
+            0.5474146755172153,
+            -0.4499312273678115,
+            0.47050710277070035
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_head_roll_06",
+          "name": "visual_p_head_roll_06",
+          "position": [
+            -0.011163326660181064,
+            -0.00012257701206698458,
+            -0.004020622211527411
+          ],
+          "quaternion": [
+            0.5366957654529201,
+            0.49504122200883577,
+            -0.4996292151122779,
+            0.4661142470073137
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_head_roll_07",
+          "name": "visual_p_head_roll_07",
+          "position": [
+            -0.027901063250401755,
+            -1.4832299148890243e-06,
+            0.0054196440057650685
+          ],
+          "quaternion": [
+            0.452160204543264,
+            0.5436461619724682,
+            0.5436461619724682,
+            0.452160204543264
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_head_roll_servo_bearing",
+          "name": "visual_p_head_roll_servo_bearing",
+          "position": [
+            0.02090875375298887,
+            1.7710707763018913e-05,
+            -1.0841482835178105e-05
+          ],
+          "quaternion": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_head_roll_08",
+          "name": "visual_p_head_roll_08",
+          "position": [
+            0.005524923834383658,
+            0.02395433714312631,
+            8.467240389258067e-05
+          ],
+          "quaternion": [
+            0.30650564452026763,
+            0.6372238930526827,
+            -0.30650564452026763,
+            0.6372238930526827
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_head_roll_09",
+          "name": "visual_p_head_roll_09",
+          "position": [
+            2.7011812696610772e-06,
+            -0.045792199232203325,
+            8.782935153797737e-05
+          ],
+          "quaternion": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_head_roll_12",
+          "name": "visual_p_head_roll_12",
+          "position": [
+            0.005247522504951669,
+            -9.480733107195359e-05,
+            0.05173740951746748
+          ],
+          "quaternion": [
+            0.5000000000000007,
+            0.5000000000000007,
+            -0.5000000000000007,
+            0.5000000000000007
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.13,
+            0.42,
+            0.23,
+            1.0
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_head_roll_x5_carrier",
+          "name": "visual_p_head_roll_x5_carrier",
+          "position": [
+            -0.009914998050903024,
+            -2.9533866289844292e-05,
+            0.032381578009427155
+          ],
+          "quaternion": [
+            -0.036374985484756206,
+            0.6957706208094212,
+            0.028140914786532634,
+            0.7167902012196024
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.08,
+            0.33,
+            0.25,
+            1.0
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_head_roll_x5_core",
+          "name": "visual_p_head_roll_x5_core",
+          "position": [
+            -0.0041300457207603955,
+            0.00012548974613488167,
+            0.031003600970581916
+          ],
+          "quaternion": [
+            0.029235084301712566,
+            0.7073043491257991,
+            -0.027901938221068123,
+            0.7057530371150473
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.42,
+            0.45,
+            0.49,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_head_side_insert",
+          "name": "visual_cad63_head_side_insert",
+          "position": [
+            -0.008002687468749204,
+            -0.04112992808222769,
+            0.020722499241818123
+          ],
+          "quaternion": [
+            0.707106781186548,
+            0.0,
+            0.0,
+            0.707106781186548
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_head_top_crown",
+          "name": "visual_cad63_head_top_crown",
+          "position": [
+            -0.015282547259633269,
+            -6.247377492298763e-05,
+            0.06491799276638158
+          ],
+          "quaternion": [
+            0.0,
+            0.6068721905097446,
+            0.0,
+            0.7947994365787565
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_head_top_rear",
+          "name": "visual_cad63_head_top_rear",
+          "position": [
+            -0.04886362290867985,
+            -6.452957926898271e-05,
+            0.04215937374221795
+          ],
+          "quaternion": [
+            0.95973302446747,
+            0.0,
+            0.2809137265185214,
+            0.0
+          ]
+        }
+      ],
+      "joint": {
+        "axis": [
+          -1.0,
+          -0.0,
+          -0.0
+        ],
+        "name": "head_roll",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "qpos_address": 15,
+        "qpos_addresses": [
+          15
+        ],
+        "reference": 0.0,
+        "type": "hinge"
+      },
+      "name": "head_roll",
+      "parent": "head_yaw",
+      "position": [
+        0.0,
+        0.0,
+        0.015917104
+      ],
+      "quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "geometries": [
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_mouth__01",
+          "name": "mouth_ground_collision",
+          "position": [
+            0.024096653390549515,
+            0.0004136560753950387,
+            -0.010134208762964093
+          ],
+          "quaternion": [
+            0.5556121186288666,
+            0.5747704164070856,
+            -0.4188859752316857,
+            0.43066075025496575
+          ]
+        },
+        {
+          "appearance_rgba": [
+            1,
+            0.819607843,
+            0,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_mouth_01",
+          "name": "visual_p_mouth_01",
+          "position": [
+            0.021941484164678293,
+            0.0004072931396489452,
+            -0.011215674357818275
+          ],
+          "quaternion": [
+            0.5542866538633708,
+            0.575605775960923,
+            -0.4196848192574566,
+            0.43047525888744226
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_mouth_02",
+          "name": "visual_p_mouth_02",
+          "position": [
+            -9.766190658496078e-07,
+            0.04171288391815533,
+            2.6810315373654932e-06
+          ],
+          "quaternion": [
+            0.707106781186548,
+            0.0,
+            0.0,
+            0.707106781186548
+          ]
+        }
+      ],
+      "joint": null,
+      "name": "mouth",
+      "parent": "head_roll",
+      "position": [
+        -9.99999997475e-10,
+        -8.8743e-05,
+        0.000187899
+      ],
+      "quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "geometries": [],
+      "joint": null,
+      "name": "camera",
+      "parent": "head_roll",
+      "position": [
+        0.0605025470762,
+        -8.87425725818e-05,
+        0.0125754098033
+      ],
+      "quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "geometries": [],
+      "joint": null,
+      "name": "tof",
+      "parent": "head_roll",
+      "position": [
+        0.0595681301868,
+        -0.000466955611438,
+        0.0481417528539
+      ],
+      "quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "geometries": [
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_right_hip_yaw__01",
+          "name": "right_hip_yaw_full_0_servo_collision",
+          "position": [
+            0.00010531633817696463,
+            -2.2820242174022922e-08,
+            -0.016882021498594565
+          ],
+          "quaternion": [
+            0.5028879025667701,
+            0.49709532028776565,
+            0.49709532028776565,
+            0.5028879025667701
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_right_hip_yaw__02",
+          "name": "right_hip_yaw_full_1_collision",
+          "position": [
+            1.7019213260836006e-10,
+            -3.673000233134255e-09,
+            -0.006149558963648326
+          ],
+          "quaternion": [
+            0.0,
+            0.7071067811865489,
+            0.0,
+            0.7071067811865489
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_right_hip_yaw_01",
+          "name": "visual_p_right_hip_yaw_01",
+          "position": [
+            0.0001887657635016905,
+            -4.531904161348237e-06,
+            -0.01688073988774691
+          ],
+          "quaternion": [
+            0.5008413338569161,
+            0.4991512495969207,
+            0.4980736017830462,
+            0.5019249700235323
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_right_hip_yaw_02",
+          "name": "visual_p_right_hip_yaw_02",
+          "position": [
+            -8.573449855457187e-09,
+            8.654920228503513e-07,
+            0.00077447693154852
+          ],
+          "quaternion": [
+            0.5000000000000007,
+            0.5000000000000007,
+            -0.5000000000000007,
+            0.5000000000000007
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_right_hip_yaw_03",
+          "name": "visual_p_right_hip_yaw_03",
+          "position": [
+            3.0497926896203e-06,
+            2.951369443707438e-06,
+            -0.006146355606804706
+          ],
+          "quaternion": [
+            0.0,
+            0.7071067811865489,
+            0.0,
+            0.7071067811865489
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_right_hip_yaw_04",
+          "name": "visual_p_right_hip_yaw_04",
+          "position": [
+            5.997530433199362e-08,
+            9.225586765806619e-07,
+            -0.0010045230758513556
+          ],
+          "quaternion": [
+            0.5000000000000007,
+            0.5000000000000007,
+            -0.5000000000000007,
+            0.5000000000000007
+          ]
+        }
+      ],
+      "joint": {
+        "axis": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "name": "right_hip_yaw",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "qpos_address": 16,
+        "qpos_addresses": [
+          16
+        ],
+        "reference": 0.0,
+        "type": "hinge"
+      },
+      "name": "right_hip_yaw",
+      "parent": "trunk_base",
+      "position": [
+        0.0,
+        -0.017497512,
+        -0.00380633732
+      ],
+      "quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "geometries": [
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_right_hip_roll__01",
+          "name": "right_hip_roll_ground_collision",
+          "position": [
+            -4.6335283399290366e-05,
+            -0.011787486828427772,
+            -1.5773487940872208e-07
+          ],
+          "quaternion": [
+            0.0019954995380816465,
+            0.7071039654687248,
+            -0.0019954995380816465,
+            0.7071039654687248
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_right_hip_roll__02",
+          "name": "right_hip_roll_full_1_collision",
+          "position": [
+            0.013613221579344977,
+            -0.03857524309441316,
+            -4.378979405972825e-06
+          ],
+          "quaternion": [
+            0.7006194474686558,
+            0.7006194474686558,
+            -0.09556353817600209,
+            -0.09556353817600209
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_right_hip_roll_01",
+          "name": "visual_p_right_hip_roll_01",
+          "position": [
+            0.013621377386653845,
+            -0.03842541336719619,
+            -0.0033662133108378917
+          ],
+          "quaternion": [
+            0.6694795349750903,
+            0.7304523313651078,
+            -0.09137503152562175,
+            -0.09943413632404534
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_right_hip_roll_02",
+          "name": "visual_p_right_hip_roll_02",
+          "position": [
+            -3.998767491974367e-05,
+            -0.011745364866267934,
+            -0.0010274836036640613
+          ],
+          "quaternion": [
+            -0.02894622701574412,
+            0.7065140592667318,
+            -0.03273905654129777,
+            0.7063484651195808
+          ]
+        }
+      ],
+      "joint": {
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "name": "right_hip_roll",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "qpos_address": 17,
+        "qpos_addresses": [
+          17
+        ],
+        "reference": 0.0,
+        "type": "hinge"
+      },
+      "name": "right_hip_roll",
+      "parent": "right_hip_yaw",
+      "position": [
+        0.000162453,
+        0.0,
+        -0.0118174
+      ],
+      "quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "geometries": [
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_right_hip_pitch__01",
+          "name": "right_hip_pitch_full_0_servo_collision",
+          "position": [
+            -0.005064618655471773,
+            -6.75980409310256e-05,
+            -3.176238730797548e-08
+          ],
+          "quaternion": [
+            0.5028932104516097,
+            0.49708995049354415,
+            -0.5028932104516097,
+            0.49708995049354415
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_right_hip_pitch__02",
+          "name": "right_hip_pitch_full_1_servo_collision",
+          "position": [
+            -0.03578288899075009,
+            -6.765523017500548e-05,
+            -0.01693978832835851
+          ],
+          "quaternion": [
+            0.7111915856775799,
+            0.7029982421467431,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_right_hip_pitch__03",
+          "name": "right_hip_pitch_full_2_collision",
+          "position": [
+            -0.024345844857907428,
+            -0.01130586963719007,
+            -0.005479241829330275
+          ],
+          "quaternion": [
+            0.6033400764568428,
+            0.3687556808254651,
+            0.3687556808254651,
+            0.6033400764568428
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_right_hip_pitch__04",
+          "name": "right_hip_pitch_full_3_collision",
+          "position": [
+            -0.024345782541321106,
+            0.011234155218829988,
+            -0.005479254194481268
+          ],
+          "quaternion": [
+            0.6033405272657593,
+            0.3687549432328698,
+            0.3687549432328698,
+            0.6033405272657593
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_right_hip_pitch__05",
+          "name": "right_hip_pitch_full_4_collision",
+          "position": [
+            -0.02683692023308792,
+            -0.014076393824281917,
+            -0.002492725100731281
+          ],
+          "quaternion": [
+            0.7353629817373148,
+            0.34963134439946125,
+            0.5139563938581885,
+            0.26990374824392493
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_right_hip_pitch_01",
+          "name": "visual_p_right_hip_pitch_01",
+          "position": [
+            -0.00498834710643685,
+            -8.890571432410772e-06,
+            -0.0008679900679044802
+          ],
+          "quaternion": [
+            0.456275016628364,
+            0.45249553923163127,
+            -0.5440330210108504,
+            0.5395266149376432
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_right_hip_pitch_02",
+          "name": "visual_p_right_hip_pitch_02",
+          "position": [
+            -0.032296961712175644,
+            -2.534959512382421e-05,
+            -0.022888426175105954
+          ],
+          "quaternion": [
+            0.7061891106798559,
+            0.7025104292681501,
+            -0.0625165944859411,
+            0.062190932944888484
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_right_hip_pitch_03",
+          "name": "visual_p_right_hip_pitch_03",
+          "position": [
+            -0.023030664859781707,
+            0.011198334327042574,
+            -0.00962780716183043
+          ],
+          "quaternion": [
+            0.6331731005051898,
+            0.3147885398114838,
+            0.3147885398114838,
+            0.6331731005051898
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_right_hip_pitch_04",
+          "name": "visual_p_right_hip_pitch_04",
+          "position": [
+            -0.02302782630939938,
+            -0.011341695123043756,
+            -0.009625977544535765
+          ],
+          "quaternion": [
+            0.6332256877662922,
+            0.31468274238176397,
+            0.31468274238176397,
+            0.6332256877662922
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.062745098,
+            0.211764706,
+            0.407843137,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_right_hip_pitch_05",
+          "name": "visual_p_right_hip_pitch_05",
+          "position": [
+            -0.023399069481700577,
+            -0.013587283665814185,
+            -0.006068876463027767
+          ],
+          "quaternion": [
+            0.7412444151532982,
+            0.3423786541186335,
+            0.4834257682941199,
+            0.31564711428619185
+          ]
+        }
+      ],
+      "joint": {
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "name": "right_hip_pitch",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "qpos_address": 18,
+        "qpos_addresses": [
+          18
+        ],
+        "reference": 0.0,
+        "type": "hinge"
+      },
+      "name": "right_hip_pitch",
+      "parent": "right_hip_roll",
+      "position": [
+        0.0,
+        -0.037537648,
+        0.0
+      ],
+      "quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "geometries": [
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_right_knee__01",
+          "name": "right_knee_full_0_servo_collision",
+          "position": [
+            4.5573338418578424e-09,
+            0.008045266833884396,
+            -0.03699240302773775
+          ],
+          "quaternion": [
+            0.6941645128791734,
+            0.7198163856562461,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_right_knee__02",
+          "name": "right_knee_full_1_collision",
+          "position": [
+            7.172415544888766e-08,
+            0.0079254737145568,
+            -0.023085412339226383
+          ],
+          "quaternion": [
+            0.0,
+            0.7071067811865489,
+            0.0,
+            0.7071067811865489
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_right_knee__03",
+          "name": "right_knee_self_collision_0",
+          "position": [
+            1.0547136635041873e-08,
+            0.00389355343542051,
+            -0.011880108902037482
+          ],
+          "quaternion": [
+            0.5278410734933582,
+            0.4705144005589847,
+            -0.4705144005589847,
+            0.5278410734933582
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_right_knee_01",
+          "name": "visual_p_right_knee_01",
+          "position": [
+            0.006411854307859472,
+            0.008138534589148443,
+            -0.03637616054602114
+          ],
+          "quaternion": [
+            0.7002083137797711,
+            0.7084075700858071,
+            -0.0623516254414519,
+            0.06308174667542116
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_right_knee_02",
+          "name": "visual_p_right_knee_02",
+          "position": [
+            0.004002518249779974,
+            0.008068908095186676,
+            -0.022733175903635158
+          ],
+          "quaternion": [
+            0.0,
+            0.6427287320664085,
+            0.0,
+            0.7660938434528183
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_right_knee_03",
+          "name": "visual_p_right_knee_03",
+          "position": [
+            0.002062898106175069,
+            0.004041806601253647,
+            -0.011707531364393408
+          ],
+          "quaternion": [
+            0.4849805650898358,
+            0.42294296425570976,
+            -0.5146663151621496,
+            0.5665965800365853
+          ]
+        }
+      ],
+      "joint": {
+        "axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "name": "right_knee",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "qpos_address": 19,
+        "qpos_addresses": [
+          19
+        ],
+        "reference": 0.0,
+        "type": "hinge"
+      },
+      "name": "right_knee",
+      "parent": "right_hip_pitch",
+      "position": [
+        -0.035782862,
+        -0.00281,
+        -0.022004439
+      ],
+      "quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "geometries": [
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_right_ankle__02",
+          "name": "right_ankle_full_1_collision",
+          "position": [
+            0.002940917881406701,
+            -0.00022169232079199462,
+            -0.008983162837476253
+          ],
+          "quaternion": [
+            0.5291090576097319,
+            0.5291090576097319,
+            -0.46908805693104433,
+            0.46908805693104433
+          ]
+        },
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_right_full_foot_upper",
+          "name": "right_foot_upper_collision",
+          "position": [
+            0.00060417552326325,
+            -0.00015745497301254148,
+            -0.0007658085684588169
+          ],
+          "quaternion": [
+            0.508671900148836,
+            0.523807220458322,
+            -0.4778913161107103,
+            0.4883633726854168
+          ]
+        },
+        {
+          "appearance_rgba": [
+            1,
+            0.819607843,
+            0,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_right_ankle_01",
+          "name": "visual_p_right_ankle_01",
+          "position": [
+            0.006764952534270105,
+            0.0008632478301734163,
+            -0.013354749324667767
+          ],
+          "quaternion": [
+            0.026717347467804187,
+            0.7268452065651806,
+            0.018689024017615297,
+            0.6860269305346387
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.18,
+            0.19,
+            0.2,
+            1.0
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_right_ankle_pad",
+          "name": "visual_p_right_ankle_pad",
+          "position": [
+            0.0070000114477495635,
+            -0.00013290407478599967,
+            -0.023755293651939034
+          ],
+          "quaternion": [
+            0.029880767438875577,
+            0.706475151535612,
+            0.029880767438875577,
+            0.706475151535612
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_p_right_ankle_02",
+          "name": "visual_p_right_ankle_02",
+          "position": [
+            0.0029402117952575055,
+            0.0006124952476280312,
+            -0.008985327532517344
+          ],
+          "quaternion": [
+            0.5291347131554166,
+            0.5291347131554166,
+            -0.46905911709925896,
+            0.46905911709925896
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_wm_right_toe_01",
+          "name": "visual_wm_right_toe_01",
+          "position": [
+            0.03619986061508991,
+            0.01764644393398375,
+            -0.01600280410866002
+          ],
+          "quaternion": [
+            0.707106781186548,
+            0.707106781186548,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_wm_right_toe_02",
+          "name": "visual_wm_right_toe_02",
+          "position": [
+            0.036199549050058864,
+            0.0007404875748863927,
+            -0.01452379642444826
+          ],
+          "quaternion": [
+            0.707106781186548,
+            0.707106781186548,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "appearance_rgba": [
+            0.055,
+            0.06,
+            0.065,
+            1
+          ],
+          "collision_only": false,
+          "mesh": "cad63_wm_right_toe_03",
+          "name": "visual_wm_right_toe_03",
+          "position": [
+            0.03625121904626621,
+            -0.01567739376865714,
+            -0.013065781581141835
+          ],
+          "quaternion": [
+            0.707106781186548,
+            0.707106781186548,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "joint": {
+        "axis": [
+          -0.0,
+          -1.0,
+          -0.0
+        ],
+        "name": "right_ankle",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "qpos_address": 20,
+        "qpos_addresses": [
+          20
+        ],
+        "reference": 0.0,
+        "type": "hinge"
+      },
+      "name": "right_ankle",
+      "parent": "right_knee",
+      "position": [
+        0.0,
+        0.008009991,
+        -0.042000005
+      ],
+      "quaternion": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "geometries": [
+        {
+          "appearance_rgba": null,
+          "collision_only": true,
+          "mesh": "c_right_ankle__01_padded",
+          "name": "right_foot_collision",
+          "position": [
+            0.005893914947771223,
+            -0.0009187444450959219,
+            0.0138636120412559
+          ],
+          "quaternion": [
+            -0.03453689674701253,
+            0.7455770514017154,
+            0.01779753949965034,
+            0.6652858864984078
+          ]
+        }
+      ],
+      "joint": null,
+      "name": "right_foot",
+      "parent": "right_ankle",
+      "position": [
+        0.0,
+        2.84217094304e-17,
+        -0.0239267332801
+      ],
+      "quaternion": [
+        0.9991067408002413,
+        -0.04225778611711021,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "nq": 21,
+  "qpos0": [
+    0.0,
+    0.0,
+    0.115154452338,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "root_free_joint": {
+    "body": "trunk_base",
+    "qpos_address": 0
+  },
+  "version": 1
+}

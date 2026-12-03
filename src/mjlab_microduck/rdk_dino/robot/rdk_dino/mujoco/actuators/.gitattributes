@@ -1,0 +1,2 @@
+# 标定由 SHA-256 校验，所有平台检出时均保留原始 LF。
+rdk_dino.json text eol=lf

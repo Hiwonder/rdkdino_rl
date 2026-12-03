@@ -1,0 +1,657 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="biped_training">
+  <asset>
+    <mesh name="c_left_hip_support" file="left_hip_support.stl" />
+    <mesh name="c_left_shin_support" file="left_shin_support.stl" />
+    <mesh name="c_right_hip_support" file="right_hip_support.stl" />
+    <mesh name="c_right_shin_support" file="right_shin_support.stl" />
+    <mesh name="c_rdk_left_foot_pad" file="c_rdk_left_foot_pad.obj" />
+    <mesh name="c_rdk_left_foot_plate" file="c_rdk_left_foot_plate.obj" />
+    <mesh name="c_rdk_left_foot_neg_wall_0" file="c_rdk_left_foot_neg_wall_0.obj" />
+    <mesh name="c_rdk_left_foot_neg_wall_1" file="c_rdk_left_foot_neg_wall_1.obj" />
+    <mesh name="c_rdk_left_foot_neg_wall_2" file="c_rdk_left_foot_neg_wall_2.obj" />
+    <mesh name="c_rdk_left_foot_neg_wall_3" file="c_rdk_left_foot_neg_wall_3.obj" />
+    <mesh name="c_rdk_left_foot_neg_ear" file="c_rdk_left_foot_neg_ear.obj" />
+    <mesh name="c_rdk_left_foot_pos_wall_0" file="c_rdk_left_foot_pos_wall_0.obj" />
+    <mesh name="c_rdk_left_foot_pos_wall_1" file="c_rdk_left_foot_pos_wall_1.obj" />
+    <mesh name="c_rdk_left_foot_pos_wall_2" file="c_rdk_left_foot_pos_wall_2.obj" />
+    <mesh name="c_rdk_left_foot_pos_wall_3" file="c_rdk_left_foot_pos_wall_3.obj" />
+    <mesh name="c_rdk_left_foot_pos_ear" file="c_rdk_left_foot_pos_ear.obj" />
+    <mesh name="c_rdk_left_foot_rear" file="c_rdk_left_foot_rear.obj" />
+    <mesh name="c_rdk_left_foot_rear_rib" file="c_rdk_left_foot_rear_rib.obj" />
+    <mesh name="c_rdk_left_foot_middle_rib" file="c_rdk_left_foot_middle_rib.obj" />
+    <mesh name="c_rdk_left_foot_front_rib" file="c_rdk_left_foot_front_rib.obj" />
+    <mesh name="c_rdk_left_foot_bridge" file="c_rdk_left_foot_bridge.obj" />
+    <mesh name="c_rdk_left_foot_front_0" file="c_rdk_left_foot_front_0.obj" />
+    <mesh name="c_rdk_left_foot_front_1" file="c_rdk_left_foot_front_1.obj" />
+    <mesh name="c_rdk_left_foot_front_2" file="c_rdk_left_foot_front_2.obj" />
+    <mesh name="c_rdk_left_foot_toe_01" file="c_rdk_left_foot_toe_01.obj" />
+    <mesh name="c_rdk_left_foot_toe_02" file="c_rdk_left_foot_toe_02.obj" />
+    <mesh name="c_rdk_left_foot_toe_03" file="c_rdk_left_foot_toe_03.obj" />
+    <mesh name="c_rdk_right_foot_pad" file="c_rdk_right_foot_pad.obj" />
+    <mesh name="c_rdk_right_foot_plate" file="c_rdk_right_foot_plate.obj" />
+    <mesh name="c_rdk_right_foot_neg_wall_0" file="c_rdk_right_foot_neg_wall_0.obj" />
+    <mesh name="c_rdk_right_foot_neg_wall_1" file="c_rdk_right_foot_neg_wall_1.obj" />
+    <mesh name="c_rdk_right_foot_neg_wall_2" file="c_rdk_right_foot_neg_wall_2.obj" />
+    <mesh name="c_rdk_right_foot_neg_wall_3" file="c_rdk_right_foot_neg_wall_3.obj" />
+    <mesh name="c_rdk_right_foot_neg_ear" file="c_rdk_right_foot_neg_ear.obj" />
+    <mesh name="c_rdk_right_foot_pos_wall_0" file="c_rdk_right_foot_pos_wall_0.obj" />
+    <mesh name="c_rdk_right_foot_pos_wall_1" file="c_rdk_right_foot_pos_wall_1.obj" />
+    <mesh name="c_rdk_right_foot_pos_wall_2" file="c_rdk_right_foot_pos_wall_2.obj" />
+    <mesh name="c_rdk_right_foot_pos_wall_3" file="c_rdk_right_foot_pos_wall_3.obj" />
+    <mesh name="c_rdk_right_foot_pos_ear" file="c_rdk_right_foot_pos_ear.obj" />
+    <mesh name="c_rdk_right_foot_rear" file="c_rdk_right_foot_rear.obj" />
+    <mesh name="c_rdk_right_foot_rear_rib" file="c_rdk_right_foot_rear_rib.obj" />
+    <mesh name="c_rdk_right_foot_middle_rib" file="c_rdk_right_foot_middle_rib.obj" />
+    <mesh name="c_rdk_right_foot_front_rib" file="c_rdk_right_foot_front_rib.obj" />
+    <mesh name="c_rdk_right_foot_bridge" file="c_rdk_right_foot_bridge.obj" />
+    <mesh name="c_rdk_right_foot_front_0" file="c_rdk_right_foot_front_0.obj" />
+    <mesh name="c_rdk_right_foot_front_1" file="c_rdk_right_foot_front_1.obj" />
+    <mesh name="c_rdk_right_foot_front_2" file="c_rdk_right_foot_front_2.obj" />
+    <mesh name="c_rdk_right_foot_toe_01" file="c_rdk_right_foot_toe_01.obj" />
+    <mesh name="c_rdk_right_foot_toe_02" file="c_rdk_right_foot_toe_02.obj" />
+    <mesh name="c_rdk_right_foot_toe_03" file="c_rdk_right_foot_toe_03.obj" />
+    <mesh name="c_left_foot_upper" file="left_foot_upper.stl" />
+    <mesh name="c_right_full_foot_upper" file="right_full_foot_upper.stl" />
+    <mesh name="c_right_full_foot_plate" file="right_full_foot_plate.stl" />
+    <mesh name="c_right_full_foot_plate_padded" file="c_right_full_foot_plate_padded.stl" />
+    <mesh name="c_rdk_upper_0" file="c_rdk_upper_0.obj" />
+    <mesh name="c_rdk_upper_1" file="c_rdk_upper_1.obj" />
+    <mesh name="c_rdk_upper_2" file="c_rdk_upper_2.obj" />
+    <mesh name="c_rdk_upper_3" file="c_rdk_upper_3.obj" />
+    <mesh name="c_rdk_upper_4" file="c_rdk_upper_4.obj" />
+    <mesh name="c_rdk_upper_5" file="c_rdk_upper_5.obj" />
+    <mesh name="c_rdk_upper_6" file="c_rdk_upper_6.obj" />
+    <mesh name="c_rdk_upper_7" file="c_rdk_upper_7.obj" />
+    <mesh name="c_rdk_upper_8" file="c_rdk_upper_8.obj" />
+    <mesh name="c_rdk_upper_9" file="c_rdk_upper_9.obj" />
+    <mesh name="c_rdk_upper_10" file="c_rdk_upper_10.obj" />
+    <mesh name="c_rdk_upper_11" file="c_rdk_upper_11.obj" />
+    <mesh name="c_rdk_crown_0" file="c_rdk_crown_0.obj" />
+    <mesh name="c_rdk_rear_0" file="c_rdk_rear_0.obj" />
+    <mesh name="c_rdk_insert_0" file="c_rdk_insert_0.obj" />
+    <mesh name="c_rdk_lower_0" file="c_rdk_lower_0.obj" />
+    <mesh name="c_rdk_lower_1" file="c_rdk_lower_1.obj" />
+    <mesh name="c_rdk_lower_2" file="c_rdk_lower_2.obj" />
+    <mesh name="c_rdk_lower_3" file="c_rdk_lower_3.obj" />
+    <mesh name="c_rdk_lower_4" file="c_rdk_lower_4.obj" />
+    <mesh name="c_rdk_lower_5" file="c_rdk_lower_5.obj" />
+    <mesh name="c_rdk_lower_6" file="c_rdk_lower_6.obj" />
+    <mesh name="c_rdk_lower_7" file="c_rdk_lower_7.obj" />
+    <mesh name="c_rdk_lower_8" file="c_rdk_lower_8.obj" />
+    <mesh name="c_rdk_lower_9" file="c_rdk_lower_9.obj" />
+    <mesh name="c_rdk_lower_10" file="c_rdk_lower_10.obj" />
+    <mesh name="c_rdk_lower_11" file="c_rdk_lower_11.obj" />
+    <mesh name="c_rdk_jaw_0" file="c_rdk_jaw_0.obj" />
+    <mesh name="c_rdk_jaw_1" file="c_rdk_jaw_1.obj" />
+    <mesh name="c_rdk_jaw_2" file="c_rdk_jaw_2.obj" />
+    <mesh name="c_rdk_jaw_3" file="c_rdk_jaw_3.obj" />
+    <mesh name="c_rdk_face_0" file="c_rdk_face_0.obj" />
+    <mesh name="c_rdk_tof_0" file="c_rdk_tof_0.obj" />
+    <mesh name="c_rdk_left_guard_0" file="c_rdk_left_guard_0.obj" />
+    <mesh name="c_rdk_left_guard_1" file="c_rdk_left_guard_1.obj" />
+    <mesh name="c_rdk_left_guard_2" file="c_rdk_left_guard_2.obj" />
+    <mesh name="c_rdk_left_guard_3" file="c_rdk_left_guard_3.obj" />
+    <mesh name="c_rdk_left_guard_4" file="c_rdk_left_guard_4.obj" />
+    <mesh name="c_rdk_left_guard_5" file="c_rdk_left_guard_5.obj" />
+    <mesh name="c_rdk_left_guard_6" file="c_rdk_left_guard_6.obj" />
+    <mesh name="c_rdk_left_guard_7" file="c_rdk_left_guard_7.obj" />
+    <mesh name="c_rdk_left_guard_8" file="c_rdk_left_guard_8.obj" />
+    <mesh name="c_rdk_left_guard_9" file="c_rdk_left_guard_9.obj" />
+    <mesh name="c_rdk_left_guard_10" file="c_rdk_left_guard_10.obj" />
+    <mesh name="c_rdk_left_guard_11" file="c_rdk_left_guard_11.obj" />
+    <mesh name="c_rdk_left_guard_12" file="c_rdk_left_guard_12.obj" />
+    <mesh name="c_rdk_left_guard_13" file="c_rdk_left_guard_13.obj" />
+    <mesh name="c_rdk_left_guard_14" file="c_rdk_left_guard_14.obj" />
+    <mesh name="c_rdk_left_guard_15" file="c_rdk_left_guard_15.obj" />
+    <mesh name="c_rdk_right_guard_0" file="c_rdk_right_guard_0.obj" />
+    <mesh name="c_rdk_right_guard_1" file="c_rdk_right_guard_1.obj" />
+    <mesh name="c_rdk_right_guard_2" file="c_rdk_right_guard_2.obj" />
+    <mesh name="c_rdk_right_guard_3" file="c_rdk_right_guard_3.obj" />
+    <mesh name="c_rdk_right_guard_4" file="c_rdk_right_guard_4.obj" />
+    <mesh name="c_rdk_right_guard_5" file="c_rdk_right_guard_5.obj" />
+    <mesh name="c_rdk_right_guard_6" file="c_rdk_right_guard_6.obj" />
+    <mesh name="c_rdk_right_guard_7" file="c_rdk_right_guard_7.obj" />
+    <mesh name="c_rdk_right_guard_8" file="c_rdk_right_guard_8.obj" />
+    <mesh name="c_rdk_right_guard_9" file="c_rdk_right_guard_9.obj" />
+    <mesh name="c_rdk_right_guard_10" file="c_rdk_right_guard_10.obj" />
+    <mesh name="c_rdk_right_guard_11" file="c_rdk_right_guard_11.obj" />
+    <mesh name="c_rdk_right_guard_12" file="c_rdk_right_guard_12.obj" />
+    <mesh name="c_rdk_right_guard_13" file="c_rdk_right_guard_13.obj" />
+    <mesh name="c_rdk_right_guard_14" file="c_rdk_right_guard_14.obj" />
+    <mesh name="c_rdk_right_guard_15" file="c_rdk_right_guard_15.obj" />
+    <mesh name="c_left_foot_plate" file="left_foot_plate.stl" />
+    <mesh name="c_left_foot_plate_padded" file="c_left_foot_plate_padded.stl" />
+    <mesh name="c_right_foot_plate" file="right_foot_plate.stl" />
+    <mesh name="c_right_foot_plate_padded" file="c_right_foot_plate_padded.stl" />
+    <mesh name="c_battery_cell" file="p_trunk_base_06.obj" />
+    <mesh name="c_board_mount" file="p_trunk_base_09.obj" />
+    <mesh name="c_power_board" file="p_trunk_base_11.obj" />
+    <material name="body_yellow" rgba="1 0.819607843 0 1" />
+    <material name="body_deep_blue" rgba="0.062745098 0.211764706 0.407843137 1" />
+    <material name="body_black" rgba="0.055 0.06 0.065 1" specular="0.3" shininess="0.2" />
+    <mesh name="v_mouth_2" file="v_mouth_2.obj" />
+    <texture type="skybox" builtin="gradient" rgb1="0.73 0.77 0.79" rgb2="0.49 0.53 0.55" width="256" height="256" />
+    <mesh name="c_trunk_base__01" file="trunk_base__01.obj" />
+    <mesh name="c_trunk_base__02" file="trunk_base__02.obj" />
+    <mesh name="c_trunk_base__03" file="trunk_base__03.stl" />
+    <mesh name="c_trunk_shell_left_rear" file="cad63_trunk_shell_left_rear.obj" />
+    <mesh name="c_trunk_shell_left_middle" file="cad63_trunk_shell_left_middle.obj" />
+    <mesh name="c_trunk_shell_left_front" file="cad63_trunk_shell_left_front.obj" />
+    <mesh name="c_trunk_shell_right_rear" file="cad63_trunk_shell_right_rear.obj" />
+    <mesh name="c_trunk_shell_right_middle" file="cad63_trunk_shell_right_middle.obj" />
+    <mesh name="c_trunk_shell_right_front" file="cad63_trunk_shell_right_front.obj" />
+    <mesh name="c_left_hand" file="c_left_hand.obj" />
+    <mesh name="c_left_finger_01" file="c_left_finger_01.obj" />
+    <mesh name="c_left_finger_02" file="c_left_finger_02.obj" />
+    <mesh name="c_left_finger_03" file="c_left_finger_03.obj" />
+    <mesh name="c_right_hand" file="c_right_hand.obj" />
+    <mesh name="c_right_finger_01" file="c_right_finger_01.obj" />
+    <mesh name="c_right_finger_02" file="c_right_finger_02.obj" />
+    <mesh name="c_right_finger_03" file="c_right_finger_03.obj" />
+    <mesh name="c_trunk_base__06" file="trunk_base__06.stl" />
+    <mesh name="c_trunk_base__07" file="trunk_base__07.stl" />
+    <mesh name="c_left_hip_yaw__01" file="left_hip_yaw__01.obj" />
+    <mesh name="c_left_hip_yaw__02" file="left_hip_yaw__02.stl" />
+    <mesh name="c_left_hip_roll__01" file="left_hip_roll__01.stl" />
+    <mesh name="c_left_hip_roll__02" file="left_hip_roll__02.stl" />
+    <mesh name="c_left_hip_pitch__01" file="left_hip_pitch__01.obj" />
+    <mesh name="c_left_hip_pitch__02" file="left_hip_pitch__02.obj" />
+    <mesh name="c_left_hip_pitch__03" file="left_hip_pitch__03.stl" />
+    <mesh name="c_left_hip_pitch__04" file="left_hip_pitch__04.stl" />
+    <mesh name="c_left_hip_pitch__05" file="left_hip_pitch__05.stl" />
+    <mesh name="c_left_knee__01" file="left_knee__01.obj" />
+    <mesh name="c_left_knee__02" file="left_knee__02.stl" />
+    <mesh name="c_left_knee__03" file="left_knee__03.stl" />
+    <mesh name="c_left_ankle__01" file="left_ankle__01.stl" />
+    <mesh name="c_left_ankle__01_padded" file="c_left_ankle__01_padded.stl" />
+    <mesh name="c_left_ankle__02" file="left_ankle__02.stl" />
+    <mesh name="c_right_hip_yaw__01" file="right_hip_yaw__01.obj" />
+    <mesh name="c_right_hip_yaw__02" file="right_hip_yaw__02.stl" />
+    <mesh name="c_right_hip_roll__01" file="right_hip_roll__01.stl" />
+    <mesh name="c_right_hip_roll__02" file="right_hip_roll__02.stl" />
+    <mesh name="c_right_hip_pitch__01" file="right_hip_pitch__01.obj" />
+    <mesh name="c_right_hip_pitch__02" file="right_hip_pitch__02.obj" />
+    <mesh name="c_right_hip_pitch__03" file="right_hip_pitch__03.stl" />
+    <mesh name="c_right_hip_pitch__04" file="right_hip_pitch__04.stl" />
+    <mesh name="c_right_hip_pitch__05" file="right_hip_pitch__05.stl" />
+    <mesh name="c_right_knee__01" file="right_knee__01.obj" />
+    <mesh name="c_right_knee__02" file="right_knee__02.stl" />
+    <mesh name="c_right_knee__03" file="right_knee__03.stl" />
+    <mesh name="c_right_ankle__01" file="right_ankle__01.stl" />
+    <mesh name="c_right_ankle__01_padded" file="c_right_ankle__01_padded.stl" />
+    <mesh name="c_right_ankle__02" file="right_ankle__02.stl" />
+    <mesh name="c_head_pitch__01" file="head_pitch__01.obj" />
+    <mesh name="c_head_pitch__02" file="head_pitch__02.obj" />
+    <mesh name="c_head_pitch__03" file="head_pitch__03.stl" />
+    <mesh name="c_neck_pitch__01" file="neck_pitch__01.stl" />
+    <mesh name="c_head_roll__01" file="head_roll__01.stl" />
+    <mesh name="c_head_roll__02" file="head_roll__02.stl" />
+    <mesh name="c_head_roll__03" file="head_roll__03.stl" />
+    <mesh name="c_head_roll__04" file="head_roll__04.stl" />
+    <mesh name="c_mouth__01" file="mouth__01.stl" />
+    <material name="display_body_yellow" rgba="1 0.819607843 0 1" />
+    <material name="display_body_deep_blue" rgba="0.062745098 0.211764706 0.407843137 1" />
+    <material name="display_body_black" rgba="0.055 0.06 0.065 1" specular="0.3" shininess="0.2" />
+    <!-- 外观来自 robot-c15cb18c5750.glb，顶点在各连杆的米制局部坐标系中。 -->
+    <mesh name="cad63_p_trunk_base_01" file="cad63_p_trunk_base_01.stl" maxhullvert="64" />
+    <mesh name="cad63_p_trunk_base_02" file="cad63_p_trunk_base_02.stl" maxhullvert="64" />
+    <mesh name="cad63_wm_right_hand" file="cad63_wm_right_hand.stl" maxhullvert="64" />
+    <mesh name="cad63_p_trunk_base_03" file="cad63_p_trunk_base_03.stl" maxhullvert="64" />
+    <mesh name="cad63_wm_left_hand" file="cad63_wm_left_hand.stl" maxhullvert="64" />
+    <mesh name="cad63_p_trunk_base_04" file="cad63_p_trunk_base_04.stl" maxhullvert="64" />
+    <mesh name="cad63_p_trunk_base_05" file="cad63_p_trunk_base_05.stl" maxhullvert="64" />
+    <mesh name="cad63_p_trunk_base_06" file="cad63_p_trunk_base_06.stl" maxhullvert="64" />
+    <mesh name="cad63_p_trunk_base_07" file="cad63_p_trunk_base_07.stl" maxhullvert="64" />
+    <mesh name="cad63_p_trunk_base_08" file="cad63_p_trunk_base_08.stl" maxhullvert="64" />
+    <mesh name="cad63_p_trunk_base_09" file="cad63_p_trunk_base_09.stl" maxhullvert="64" />
+    <mesh name="cad63_p_trunk_base_10" file="cad63_p_trunk_base_10.stl" maxhullvert="64" />
+    <mesh name="cad63_p_trunk_base_11" file="cad63_p_trunk_base_11.stl" maxhullvert="64" />
+    <mesh name="cad63_p_left_hip_yaw_01" file="cad63_p_left_hip_yaw_01.stl" maxhullvert="64" />
+    <mesh name="cad63_p_left_hip_yaw_02" file="cad63_p_left_hip_yaw_02.stl" maxhullvert="64" />
+    <mesh name="cad63_p_left_hip_yaw_03" file="cad63_p_left_hip_yaw_03.stl" maxhullvert="64" />
+    <mesh name="cad63_p_left_hip_yaw_04" file="cad63_p_left_hip_yaw_04.stl" maxhullvert="64" />
+    <mesh name="cad63_p_left_hip_roll_01" file="cad63_p_left_hip_roll_01.stl" maxhullvert="64" />
+    <mesh name="cad63_p_left_hip_roll_02" file="cad63_p_left_hip_roll_02.stl" maxhullvert="64" />
+    <mesh name="cad63_p_left_hip_pitch_01" file="cad63_p_left_hip_pitch_01.stl" maxhullvert="64" />
+    <mesh name="cad63_p_left_hip_pitch_02" file="cad63_p_left_hip_pitch_02.stl" maxhullvert="64" />
+    <mesh name="cad63_p_left_hip_pitch_03" file="cad63_p_left_hip_pitch_03.stl" maxhullvert="64" />
+    <mesh name="cad63_p_left_hip_pitch_04" file="cad63_p_left_hip_pitch_04.stl" maxhullvert="64" />
+    <mesh name="cad63_p_left_hip_pitch_05" file="cad63_p_left_hip_pitch_05.stl" maxhullvert="64" />
+    <mesh name="cad63_p_left_knee_01" file="cad63_p_left_knee_01.stl" maxhullvert="64" />
+    <mesh name="cad63_p_left_knee_02" file="cad63_p_left_knee_02.stl" maxhullvert="64" />
+    <mesh name="cad63_p_left_knee_03" file="cad63_p_left_knee_03.stl" maxhullvert="64" />
+    <mesh name="cad63_p_left_ankle_01" file="cad63_p_left_ankle_01.stl" maxhullvert="64" />
+    <mesh name="cad63_p_left_ankle_02" file="cad63_p_left_ankle_02.stl" maxhullvert="64" />
+    <mesh name="cad63_p_left_ankle_pad" file="cad63_p_left_ankle_pad.stl" maxhullvert="64" />
+    <mesh name="cad63_p_right_hip_yaw_01" file="cad63_p_right_hip_yaw_01.stl" maxhullvert="64" />
+    <mesh name="cad63_p_right_hip_yaw_02" file="cad63_p_right_hip_yaw_02.stl" maxhullvert="64" />
+    <mesh name="cad63_p_right_hip_yaw_03" file="cad63_p_right_hip_yaw_03.stl" maxhullvert="64" />
+    <mesh name="cad63_p_right_hip_yaw_04" file="cad63_p_right_hip_yaw_04.stl" maxhullvert="64" />
+    <mesh name="cad63_p_right_hip_roll_01" file="cad63_p_right_hip_roll_01.stl" maxhullvert="64" />
+    <mesh name="cad63_p_right_hip_roll_02" file="cad63_p_right_hip_roll_02.stl" maxhullvert="64" />
+    <mesh name="cad63_p_right_hip_pitch_01" file="cad63_p_right_hip_pitch_01.stl" maxhullvert="64" />
+    <mesh name="cad63_p_right_hip_pitch_02" file="cad63_p_right_hip_pitch_02.stl" maxhullvert="64" />
+    <mesh name="cad63_p_right_hip_pitch_03" file="cad63_p_right_hip_pitch_03.stl" maxhullvert="64" />
+    <mesh name="cad63_p_right_hip_pitch_04" file="cad63_p_right_hip_pitch_04.stl" maxhullvert="64" />
+    <mesh name="cad63_p_right_hip_pitch_05" file="cad63_p_right_hip_pitch_05.stl" maxhullvert="64" />
+    <mesh name="cad63_p_right_knee_01" file="cad63_p_right_knee_01.stl" maxhullvert="64" />
+    <mesh name="cad63_p_right_knee_02" file="cad63_p_right_knee_02.stl" maxhullvert="64" />
+    <mesh name="cad63_p_right_knee_03" file="cad63_p_right_knee_03.stl" maxhullvert="64" />
+    <mesh name="cad63_p_right_ankle_01" file="cad63_p_right_ankle_01.stl" maxhullvert="64" />
+    <mesh name="cad63_p_right_ankle_02" file="cad63_p_right_ankle_02.stl" maxhullvert="64" />
+    <mesh name="cad63_p_right_ankle_pad" file="cad63_p_right_ankle_pad.stl" maxhullvert="64" />
+    <mesh name="cad63_p_head_pitch_01" file="cad63_p_head_pitch_01.stl" maxhullvert="64" />
+    <mesh name="cad63_p_head_pitch_02" file="cad63_p_head_pitch_02.stl" maxhullvert="64" />
+    <mesh name="cad63_p_head_pitch_03" file="cad63_p_head_pitch_03.stl" maxhullvert="64" />
+    <mesh name="cad63_p_neck_pitch_01" file="cad63_p_neck_pitch_01.stl" maxhullvert="64" />
+    <mesh name="cad63_p_neck_pitch_02" file="cad63_p_neck_pitch_02.stl" maxhullvert="64" />
+    <mesh name="cad63_p_neck_pitch_03" file="cad63_p_neck_pitch_03.stl" maxhullvert="64" />
+    <mesh name="cad63_p_head_yaw_01" file="cad63_p_head_yaw_01.stl" maxhullvert="64" />
+    <mesh name="cad63_p_head_yaw_02" file="cad63_p_head_yaw_02.stl" maxhullvert="64" />
+    <mesh name="cad63_p_head_yaw_03" file="cad63_p_head_yaw_03.stl" maxhullvert="64" />
+    <mesh name="cad63_p_head_yaw_04" file="cad63_p_head_yaw_04.stl" maxhullvert="64" />
+    <mesh name="cad63_p_head_roll_01" file="cad63_p_head_roll_01.stl" maxhullvert="64" />
+    <mesh name="cad63_p_head_roll_02" file="cad63_p_head_roll_02.stl" maxhullvert="64" />
+    <mesh name="cad63_p_head_roll_03" file="cad63_p_head_roll_03.stl" maxhullvert="64" />
+    <mesh name="cad63_p_head_roll_04" file="cad63_p_head_roll_04.stl" maxhullvert="64" />
+    <mesh name="cad63_p_head_roll_05" file="cad63_p_head_roll_05.stl" maxhullvert="64" />
+    <mesh name="cad63_p_head_roll_06" file="cad63_p_head_roll_06.stl" maxhullvert="64" />
+    <mesh name="cad63_p_head_roll_07" file="cad63_p_head_roll_07.stl" maxhullvert="64" />
+    <mesh name="cad63_p_head_roll_servo_bearing" file="cad63_p_head_roll_servo_bearing.stl" maxhullvert="64" />
+    <mesh name="cad63_p_head_roll_08" file="cad63_p_head_roll_08.stl" maxhullvert="64" />
+    <mesh name="cad63_p_head_roll_09" file="cad63_p_head_roll_09.stl" maxhullvert="64" />
+    <mesh name="cad63_p_head_roll_12" file="cad63_p_head_roll_12.stl" maxhullvert="64" />
+    <mesh name="cad63_p_head_roll_x5_carrier" file="cad63_p_head_roll_x5_carrier.msh" maxhullvert="64" />
+    <mesh name="cad63_p_head_roll_x5_core" file="cad63_p_head_roll_x5_core.msh" maxhullvert="64" />
+    <mesh name="cad63_p_mouth_01" file="cad63_p_mouth_01.stl" maxhullvert="64" />
+    <mesh name="cad63_p_mouth_02" file="cad63_p_mouth_02.stl" maxhullvert="64" />
+    <mesh name="cad63_wm_left_toe_01" file="cad63_wm_left_toe_01.stl" maxhullvert="64" />
+    <mesh name="cad63_wm_left_toe_02" file="cad63_wm_left_toe_02.stl" maxhullvert="64" />
+    <mesh name="cad63_wm_left_toe_03" file="cad63_wm_left_toe_03.stl" maxhullvert="64" />
+    <mesh name="cad63_wm_right_toe_01" file="cad63_wm_right_toe_01.stl" maxhullvert="64" />
+    <mesh name="cad63_wm_right_toe_02" file="cad63_wm_right_toe_02.stl" maxhullvert="64" />
+    <mesh name="cad63_wm_right_toe_03" file="cad63_wm_right_toe_03.stl" maxhullvert="64" />
+    <mesh name="cad63_wm_right_finger_01" file="cad63_wm_right_finger_01.stl" maxhullvert="64" />
+    <mesh name="cad63_wm_right_finger_02" file="cad63_wm_right_finger_02.stl" maxhullvert="64" />
+    <mesh name="cad63_wm_right_finger_03" file="cad63_wm_right_finger_03.stl" maxhullvert="64" />
+    <mesh name="cad63_wm_left_finger_01" file="cad63_wm_left_finger_01.stl" maxhullvert="64" />
+    <mesh name="cad63_wm_left_finger_02" file="cad63_wm_left_finger_02.stl" maxhullvert="64" />
+    <mesh name="cad63_wm_left_finger_03" file="cad63_wm_left_finger_03.stl" maxhullvert="64" />
+    <mesh name="cad63_wm_right_shoulder_ring" file="cad63_wm_right_shoulder_ring.stl" maxhullvert="64" />
+    <mesh name="cad63_wm_left_shoulder_ring" file="cad63_wm_left_shoulder_ring.stl" maxhullvert="64" />
+    <mesh name="c_rdk_back_horn_base" file="c_rdk_back_horn_base.obj" />
+    <mesh name="c_rdk_back_horn_neck" file="c_rdk_back_horn_neck.obj" />
+    <mesh name="c_rdk_back_horn_cap" file="c_rdk_back_horn_cap.obj" />
+    <mesh name="cad63_wm_back_horn" file="cad63_wm_back_horn.stl" maxhullvert="64" />
+    <mesh name="cad63_head_side_insert" file="cad63_head_side_insert.stl" maxhullvert="64" />
+    <mesh name="cad63_head_top_crown" file="cad63_head_top_crown.stl" maxhullvert="64" />
+    <mesh name="cad63_head_top_rear" file="cad63_head_top_rear.stl" maxhullvert="64" />
+  </asset>
+  <worldbody>
+    <!-- 同构件沿用 WonderDuck 的原质量，整机质量由各刚体相加。 -->
+    <!-- 实测整机 895 g 用于核对仿真模型。 -->
+    <body name="trunk_base" pos="0 0 0.115154452338">
+      <!-- 双舵机连接件、双手本体与六根手指按各自质量和分布合成到躯干。 -->
+      <inertial pos="-0.0132816193958402 -0.0001624564466201383 0.02699382680979944" mass="0.1355" fullinertia="0.000138054607401671 0.0001781785585285544 0.000226625288717849 -1.018978350548255e-07 1.517737773043892e-05 2.629709409222202e-07" />
+      <freejoint name="root_freejoint" />
+      <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="trunk_base_full_0_servo_collision" mesh="c_trunk_base__01" density="0" friction="1 0.005 0.0001" condim="3" />
+      <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="trunk_base_full_1_servo_collision" mesh="c_trunk_base__02" density="0" friction="1 0.005 0.0001" condim="3" />
+      <geom name="battery_cell_self_collision" type="mesh" mesh="c_battery_cell" group="3" contype="0" conaffinity="0" density="0" friction="1 0.005 0.0001" condim="3" />
+      <geom name="board_mount_self_collision" type="mesh" mesh="c_board_mount" group="3" contype="0" conaffinity="0" density="0" friction="1 0.005 0.0001" condim="3" />
+      <geom name="power_board_self_collision" type="mesh" mesh="c_power_board" group="3" contype="0" conaffinity="0" density="0" friction="1 0.005 0.0001" condim="3" />
+      <geom type="mesh" group="3" contype="2" conaffinity="2" rgba="0.7 0.72 0.73 0.3" name="trunk_base_self_collision_0" mesh="c_trunk_base__03" density="0" friction="1 0.005 0.0001" condim="3" />
+      <!-- 分段凸包沿用原外壳的接触属性，减小对开口的填充。 -->
+      <geom type="mesh" group="3" contype="2" conaffinity="2" rgba="0.7 0.72 0.73 0.3" name="trunk_shell_left_rear_collision" mesh="c_trunk_shell_left_rear" density="0" friction="1 0.005 0.0001" condim="3" />
+      <geom type="mesh" group="3" contype="2" conaffinity="2" rgba="0.7 0.72 0.73 0.3" name="trunk_shell_left_middle_collision" mesh="c_trunk_shell_left_middle" density="0" friction="1 0.005 0.0001" condim="3" />
+      <geom type="mesh" group="3" contype="2" conaffinity="2" rgba="0.7 0.72 0.73 0.3" name="trunk_shell_left_front_collision" mesh="c_trunk_shell_left_front" density="0" friction="1 0.005 0.0001" condim="3" />
+      <geom type="mesh" group="3" contype="2" conaffinity="2" rgba="0.7 0.72 0.73 0.3" name="trunk_shell_right_rear_collision" mesh="c_trunk_shell_right_rear" density="0" friction="1 0.005 0.0001" condim="3" />
+      <geom type="mesh" group="3" contype="2" conaffinity="2" rgba="0.7 0.72 0.73 0.3" name="trunk_shell_right_middle_collision" mesh="c_trunk_shell_right_middle" density="0" friction="1 0.005 0.0001" condim="3" />
+      <geom type="mesh" group="3" contype="2" conaffinity="2" rgba="0.7 0.72 0.73 0.3" name="trunk_shell_right_front_collision" mesh="c_trunk_shell_right_front" density="0" friction="1 0.005 0.0001" condim="3" />
+      <geom type="mesh" group="3" contype="2" conaffinity="2" rgba="0.7 0.72 0.73 0.3" name="left_hand_collision" mesh="c_left_hand" density="0" friction="1 0.005 0.0001" condim="3" />
+      <geom type="mesh" group="3" contype="2" conaffinity="2" rgba="0.7 0.72 0.73 0.3" name="left_finger_01_collision" mesh="c_left_finger_01" density="0" friction="1 0.005 0.0001" condim="3" />
+      <geom type="mesh" group="3" contype="2" conaffinity="2" rgba="0.7 0.72 0.73 0.3" name="left_finger_02_collision" mesh="c_left_finger_02" density="0" friction="1 0.005 0.0001" condim="3" />
+      <geom type="mesh" group="3" contype="2" conaffinity="2" rgba="0.7 0.72 0.73 0.3" name="left_finger_03_collision" mesh="c_left_finger_03" density="0" friction="1 0.005 0.0001" condim="3" />
+      <geom type="mesh" group="3" contype="2" conaffinity="2" rgba="0.7 0.72 0.73 0.3" name="right_hand_collision" mesh="c_right_hand" density="0" friction="1 0.005 0.0001" condim="3" />
+      <geom type="mesh" group="3" contype="2" conaffinity="2" rgba="0.7 0.72 0.73 0.3" name="right_finger_01_collision" mesh="c_right_finger_01" density="0" friction="1 0.005 0.0001" condim="3" />
+      <geom type="mesh" group="3" contype="2" conaffinity="2" rgba="0.7 0.72 0.73 0.3" name="right_finger_02_collision" mesh="c_right_finger_02" density="0" friction="1 0.005 0.0001" condim="3" />
+      <geom type="mesh" group="3" contype="2" conaffinity="2" rgba="0.7 0.72 0.73 0.3" name="right_finger_03_collision" mesh="c_right_finger_03" density="0" friction="1 0.005 0.0001" condim="3" />
+      <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="trunk_base_ground_collision" mesh="c_trunk_base__06" density="0" friction="1 0.005 0.0001" condim="3" />
+      <geom type="mesh" group="3" contype="2" conaffinity="2" rgba="0.7 0.72 0.73 0.3" name="trunk_base_self_collision_3" mesh="c_trunk_base__07" density="0" friction="1 0.005 0.0001" condim="3" />
+      <body name="imu" pos="-0.0342743208314 1.92804867531e-06 -0.003127230131" quat="0.707106781188 0 -0.707106781185 0">
+        <site name="imu" type="sphere" size="0.002" group="3" />
+      </body>
+      <!-- 共用的电池、电池盖、PCB 盖、电路板支架和电源板合并在此。 -->
+      <body name="rear_module" pos="-0.0455853361077 0.000232206451533 0.00131213597452">
+        <inertial pos="-0.0001331803612488965 -0.0001641492937809814 0.0001884325614054561" mass="0.13095276441" fullinertia="7.090469968448445e-05 6.252423163597792e-05 2.722193657348205e-05 -3.300181679539327e-08 -4.051215062078011e-06 -1.759521793337605e-07" />
+      </body>
+      <body name="left_hip_yaw" pos="0 0.017502488 -0.003806337320">
+        <inertial pos="-0.0003389107561836835 -1.579124209990802e-06 -0.01354446535078338" mass="0.02722" fullinertia="2.902126641625701e-06 4.541837641848617e-06 3.13082936704511e-06 -4.895130091417698e-10 -2.486195380454879e-08 -1.844770475335432e-10" />
+        <joint name="left_hip_yaw" type="hinge" axis="-0 -0 -1" range="-0.4537856055185257 0.5235987755982988" limited="true" armature="0.000646120906221" damping="0.00342827127947" frictionloss="0.0132018233334" />
+        <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="left_hip_yaw_full_0_servo_collision" mesh="c_left_hip_yaw__01" density="0" friction="1 0.005 0.0001" condim="3" />
+        <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="left_hip_yaw_full_1_collision" mesh="c_left_hip_yaw__02" density="0" friction="1 0.005 0.0001" condim="3" />
+        <body name="left_hip_roll" pos="0.000162453 0 -0.0118174">
+          <inertial pos="0.005203540038425771 0.01957148392021964 -0.001707856772740872" mass="0.0096" fullinertia="2.162957854905099e-06 2.39498870049844e-06 4.01704604903831e-06 -5.002282251266177e-07 4.352472436258937e-08 1.430088812674698e-07" />
+          <joint name="left_hip_roll" type="hinge" axis="1 0 0" range="-0.69813170079773179 0.4537856055185257" limited="true" armature="0.000646120906221" damping="0.00342827127947" frictionloss="0.0132018233334" />
+          <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="left_hip_roll_ground_collision" mesh="c_left_hip_roll__01" density="0" friction="1 0.005 0.0001" condim="3" />
+          <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="left_hip_roll_full_1_collision" mesh="c_left_hip_roll__02" density="0" friction="1 0.005 0.0001" condim="3" />
+          <body name="left_hip_pitch" pos="0 0.037537648 0">
+            <inertial pos="-0.01952671154157764 0.003192987616396757 -0.01049717480306461" mass="0.05722" fullinertia="1.718093543133425e-05 2.347760998139293e-05 2.166246110452863e-05 -3.375516339965886e-07 -7.316252475646726e-06 -2.735037592726758e-07" />
+            <joint name="left_hip_pitch" type="hinge" axis="0 1 0" range="-1.9198621771937625 0.75049157835756175" limited="true" armature="0.000646120906221" damping="0.00342827127947" frictionloss="0.0132018233334" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="left_hip_pitch_full_0_servo_collision" mesh="c_left_hip_pitch__01" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="left_hip_pitch_full_1_servo_collision" mesh="c_left_hip_pitch__02" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="left_hip_pitch_full_2_collision" mesh="c_left_hip_pitch__03" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="left_hip_pitch_full_3_collision" mesh="c_left_hip_pitch__04" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="left_hip_pitch_full_4_collision" mesh="c_rdk_left_guard_0" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_left_guard_1_collision" mesh="c_rdk_left_guard_1" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_left_guard_2_collision" mesh="c_rdk_left_guard_2" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_left_guard_3_collision" mesh="c_rdk_left_guard_3" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_left_guard_4_collision" mesh="c_rdk_left_guard_4" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_left_guard_5_collision" mesh="c_rdk_left_guard_5" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_left_guard_6_collision" mesh="c_rdk_left_guard_6" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_left_guard_7_collision" mesh="c_rdk_left_guard_7" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_left_guard_8_collision" mesh="c_rdk_left_guard_8" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_left_guard_9_collision" mesh="c_rdk_left_guard_9" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_left_guard_10_collision" mesh="c_rdk_left_guard_10" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_left_guard_11_collision" mesh="c_rdk_left_guard_11" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_left_guard_12_collision" mesh="c_rdk_left_guard_12" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_left_guard_13_collision" mesh="c_rdk_left_guard_13" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_left_guard_14_collision" mesh="c_rdk_left_guard_14" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_left_guard_15_collision" mesh="c_rdk_left_guard_15" density="0" friction="1 0.005 0.0001" condim="3" />
+            <body name="left_knee" pos="-0.035782862 0.00281 -0.022004439">
+              <inertial pos="0.005454730232544978 -0.00804776915381041 -0.03092978257560886" mass="0.02954" fullinertia="6.936366651248461e-06 4.871583975781983e-06 4.417981798006056e-06 7.312821465756788e-08 4.584603485649112e-07 -4.248018894098434e-07" />
+              <joint name="left_knee" type="hinge" axis="-0 -1 -0" range="-1.2217304763960306 1.2915436464758039" limited="true" armature="0.000646120906221" damping="0.00342827127947" frictionloss="0.0132018233334" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="left_knee_full_0_servo_collision" mesh="c_left_knee__01" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="left_knee_full_1_collision" mesh="c_left_knee__02" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="2" conaffinity="2" rgba="0.7 0.72 0.73 0.3" name="left_knee_self_collision_0" mesh="c_left_knee__03" density="0" friction="1 0.005 0.0001" condim="3" />
+              <body name="left_ankle" pos="0 -0.008010064 -0.042000005">
+                <inertial pos="0.009701492945757494 -0.001039958767997428 -0.0151301243353243" mass="0.0291" fullinertia="7.801877850667763e-06 9.900027187892537e-06 1.533839204873949e-05 -3.083232167720667e-08 1.271416435117211e-07 -3.353903071762556e-07" />
+                <joint name="left_ankle" type="hinge" axis="0 1 0" range="-1.44862327915529 1.22173047639603" limited="true" armature="0.000646120906221" damping="0.00342827127947" frictionloss="0.0132018233334" />
+                <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="left_ankle_full_1_collision" mesh="c_left_ankle__02" density="0" friction="1 0.005 0.0001" condim="3" />
+                <body name="left_foot" pos="-9.94759830064e-17 -2.84217094304e-17 -0.0239267395385" quat="0.9991067408 0.0422577861171 0 0">
+                  <site name="left_foot" type="sphere" size="0.002" pos="0 0 0" group="3" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="left_foot_collision" mesh="c_rdk_left_foot_pad" density="0" friction="1 0.005 0.0001" condim="3" pos="9.94759830063519e-17 0.00202037575104459 0.0238412866005016" quat="0.9991067408 -0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="left_foot_upper_collision" mesh="c_rdk_left_foot_plate" density="0" friction="1 0.005 0.0001" condim="3" pos="9.94759830063519e-17 0.00202037575104459 0.0238412866005016" quat="0.9991067408 -0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_left_foot_neg_wall_0_collision" mesh="c_rdk_left_foot_neg_wall_0" density="0" friction="1 0.005 0.0001" condim="3" pos="9.94759830063519e-17 0.00202037575104459 0.0238412866005016" quat="0.9991067408 -0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_left_foot_neg_wall_1_collision" mesh="c_rdk_left_foot_neg_wall_1" density="0" friction="1 0.005 0.0001" condim="3" pos="9.94759830063519e-17 0.00202037575104459 0.0238412866005016" quat="0.9991067408 -0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_left_foot_neg_wall_2_collision" mesh="c_rdk_left_foot_neg_wall_2" density="0" friction="1 0.005 0.0001" condim="3" pos="9.94759830063519e-17 0.00202037575104459 0.0238412866005016" quat="0.9991067408 -0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_left_foot_neg_wall_3_collision" mesh="c_rdk_left_foot_neg_wall_3" density="0" friction="1 0.005 0.0001" condim="3" pos="9.94759830063519e-17 0.00202037575104459 0.0238412866005016" quat="0.9991067408 -0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_left_foot_neg_ear_collision" mesh="c_rdk_left_foot_neg_ear" density="0" friction="1 0.005 0.0001" condim="3" pos="9.94759830063519e-17 0.00202037575104459 0.0238412866005016" quat="0.9991067408 -0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_left_foot_pos_wall_0_collision" mesh="c_rdk_left_foot_pos_wall_0" density="0" friction="1 0.005 0.0001" condim="3" pos="9.94759830063519e-17 0.00202037575104459 0.0238412866005016" quat="0.9991067408 -0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_left_foot_pos_wall_1_collision" mesh="c_rdk_left_foot_pos_wall_1" density="0" friction="1 0.005 0.0001" condim="3" pos="9.94759830063519e-17 0.00202037575104459 0.0238412866005016" quat="0.9991067408 -0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_left_foot_pos_wall_2_collision" mesh="c_rdk_left_foot_pos_wall_2" density="0" friction="1 0.005 0.0001" condim="3" pos="9.94759830063519e-17 0.00202037575104459 0.0238412866005016" quat="0.9991067408 -0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_left_foot_pos_wall_3_collision" mesh="c_rdk_left_foot_pos_wall_3" density="0" friction="1 0.005 0.0001" condim="3" pos="9.94759830063519e-17 0.00202037575104459 0.0238412866005016" quat="0.9991067408 -0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_left_foot_pos_ear_collision" mesh="c_rdk_left_foot_pos_ear" density="0" friction="1 0.005 0.0001" condim="3" pos="9.94759830063519e-17 0.00202037575104459 0.0238412866005016" quat="0.9991067408 -0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_left_foot_rear_collision" mesh="c_rdk_left_foot_rear" density="0" friction="1 0.005 0.0001" condim="3" pos="9.94759830063519e-17 0.00202037575104459 0.0238412866005016" quat="0.9991067408 -0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_left_foot_rear_rib_collision" mesh="c_rdk_left_foot_rear_rib" density="0" friction="1 0.005 0.0001" condim="3" pos="9.94759830063519e-17 0.00202037575104459 0.0238412866005016" quat="0.9991067408 -0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_left_foot_middle_rib_collision" mesh="c_rdk_left_foot_middle_rib" density="0" friction="1 0.005 0.0001" condim="3" pos="9.94759830063519e-17 0.00202037575104459 0.0238412866005016" quat="0.9991067408 -0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_left_foot_front_rib_collision" mesh="c_rdk_left_foot_front_rib" density="0" friction="1 0.005 0.0001" condim="3" pos="9.94759830063519e-17 0.00202037575104459 0.0238412866005016" quat="0.9991067408 -0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_left_foot_bridge_collision" mesh="c_rdk_left_foot_bridge" density="0" friction="1 0.005 0.0001" condim="3" pos="9.94759830063519e-17 0.00202037575104459 0.0238412866005016" quat="0.9991067408 -0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_left_foot_front_0_collision" mesh="c_rdk_left_foot_front_0" density="0" friction="1 0.005 0.0001" condim="3" pos="9.94759830063519e-17 0.00202037575104459 0.0238412866005016" quat="0.9991067408 -0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_left_foot_front_1_collision" mesh="c_rdk_left_foot_front_1" density="0" friction="1 0.005 0.0001" condim="3" pos="9.94759830063519e-17 0.00202037575104459 0.0238412866005016" quat="0.9991067408 -0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_left_foot_front_2_collision" mesh="c_rdk_left_foot_front_2" density="0" friction="1 0.005 0.0001" condim="3" pos="9.94759830063519e-17 0.00202037575104459 0.0238412866005016" quat="0.9991067408 -0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_left_foot_toe_01_collision" mesh="c_rdk_left_foot_toe_01" density="0" friction="1 0.005 0.0001" condim="3" pos="9.94759830063519e-17 0.00202037575104459 0.0238412866005016" quat="0.9991067408 -0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_left_foot_toe_02_collision" mesh="c_rdk_left_foot_toe_02" density="0" friction="1 0.005 0.0001" condim="3" pos="9.94759830063519e-17 0.00202037575104459 0.0238412866005016" quat="0.9991067408 -0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_left_foot_toe_03_collision" mesh="c_rdk_left_foot_toe_03" density="0" friction="1 0.005 0.0001" condim="3" pos="9.94759830063519e-17 0.00202037575104459 0.0238412866005016" quat="0.9991067408 -0.0422577861171 -0 -0" priority="1" />
+                </body>
+                <geom name="visual_p_left_ankle_01" type="mesh" mesh="cad63_p_left_ankle_01" group="2" contype="0" conaffinity="0" rgba="1 0.819607843 0 1" density="0" />
+                <geom name="visual_p_left_ankle_pad" type="mesh" mesh="cad63_p_left_ankle_pad" group="2" contype="0" conaffinity="0" rgba="0.18 0.19 0.2 1" density="0" />
+                <geom name="visual_p_left_ankle_02" type="mesh" mesh="cad63_p_left_ankle_02" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+                <geom name="visual_wm_left_toe_01" type="mesh" mesh="cad63_wm_left_toe_01" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+                <geom name="visual_wm_left_toe_02" type="mesh" mesh="cad63_wm_left_toe_02" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+                <geom name="visual_wm_left_toe_03" type="mesh" mesh="cad63_wm_left_toe_03" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+              </body>
+              <geom name="visual_p_left_knee_01" type="mesh" mesh="cad63_p_left_knee_01" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+              <geom name="visual_p_left_knee_02" type="mesh" mesh="cad63_p_left_knee_02" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+              <geom name="visual_p_left_knee_03" type="mesh" mesh="cad63_p_left_knee_03" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+            </body>
+            <geom name="visual_p_left_hip_pitch_01" type="mesh" mesh="cad63_p_left_hip_pitch_01" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+            <geom name="visual_p_left_hip_pitch_02" type="mesh" mesh="cad63_p_left_hip_pitch_02" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+            <geom name="visual_p_left_hip_pitch_03" type="mesh" mesh="cad63_p_left_hip_pitch_03" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+            <geom name="visual_p_left_hip_pitch_04" type="mesh" mesh="cad63_p_left_hip_pitch_04" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+            <geom name="visual_p_left_hip_pitch_05" type="mesh" mesh="cad63_p_left_hip_pitch_05" group="2" contype="0" conaffinity="0" rgba="0.062745098 0.211764706 0.407843137 1" density="0" />
+          </body>
+          <geom name="visual_p_left_hip_roll_01" type="mesh" mesh="cad63_p_left_hip_roll_01" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+          <geom name="visual_p_left_hip_roll_02" type="mesh" mesh="cad63_p_left_hip_roll_02" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+        </body>
+        <geom name="visual_p_left_hip_yaw_01" type="mesh" mesh="cad63_p_left_hip_yaw_01" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+        <geom name="visual_p_left_hip_yaw_02" type="mesh" mesh="cad63_p_left_hip_yaw_02" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+        <geom name="visual_p_left_hip_yaw_03" type="mesh" mesh="cad63_p_left_hip_yaw_03" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+        <geom name="visual_p_left_hip_yaw_04" type="mesh" mesh="cad63_p_left_hip_yaw_04" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+      </body>
+      <body name="head_pitch" pos="0.019989344 0 0.03966658">
+        <inertial pos="0.0002439787762431202 -0.0008935104121456723 0.02499160844814114" mass="0.04418" fullinertia="2.350463237038833e-05 2.028017968560587e-05 5.538062532004487e-06 -5.281487139098216e-09 -1.372363017153424e-09 -1.08466358878735e-09" />
+        <joint name="neck_pitch" type="hinge" axis="-0 -1 -0" range="-2.2689280275926285 0.95993108859688125" limited="true" armature="0.000646120906221" damping="0.00342827127947" frictionloss="0.0132018233334" />
+        <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="head_pitch_full_0_servo_collision" mesh="c_head_pitch__01" density="0" friction="1 0.005 0.0001" condim="3" />
+        <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="head_pitch_full_1_servo_collision" mesh="c_head_pitch__02" density="0" friction="1 0.005 0.0001" condim="3" />
+        <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="head_pitch_full_2_collision" mesh="c_head_pitch__03" density="0" friction="1 0.005 0.0001" condim="3" />
+        <body name="neck_pitch" pos="0 0 0.049993328">
+          <inertial pos="-9.318597797199065e-07 -0.0003673763021754551 0.01371562025658305" mass="0.00585" fullinertia="7.314282048079785e-07 3.333546392747275e-07 7.026664314308072e-07 -3.150725472402712e-13 -3.304130737684004e-13 -9.006741551189825e-15" />
+          <joint name="head_pitch" type="hinge" axis="0 1 0" range="-1.5707963267948966 1.4486232791552935" limited="true" armature="0.000646120906221" damping="0.00342827127947" frictionloss="0.0132018233334" />
+          <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="neck_pitch_full_0_collision" mesh="c_neck_pitch__01" density="0" friction="1 0.005 0.0001" condim="3" />
+          <body name="head_yaw" pos="0 0 0.020888405320">
+            <inertial pos="0.0008025850169872558 -0.004844816876605732 0.01561346406280791" mass="0.0271" fullinertia="4.134178020965462e-06 4.032283164998162e-06 2.865203134675035e-06 -4.848568101779155e-09 -1.814851273630298e-07 2.395548531989309e-07" />
+            <joint name="head_yaw" type="hinge" axis="0 0 1" range="-2.0943951023931953 2.0943951023931953" limited="true" armature="0.000646120906221" damping="0.00342827127947" frictionloss="0.0132018233334" />
+            <body name="head_roll" pos="0 0 0.015917104">
+              <inertial pos="0.002516623106324828 0.0001085892286796117 0.02253925693053692" mass="0.2109" fullinertia="0.0002031955930913924 0.0002629882529450538 0.0002936095461183586 -2.222825297879139e-06 -1.424015947479644e-05 4.037843827074994e-06" />
+              <joint name="head_roll" type="hinge" axis="-1 -0 -0" range="-0.29670597283903605 0.29670597283903605" limited="true" armature="0.000646120906221" damping="0.00342827127947" frictionloss="0.0132018233334" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="head_roll_full_tof_collision" mesh="c_rdk_tof_0" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="head_bottom_ground_collision" mesh="c_rdk_lower_0" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_lower_1_collision" mesh="c_rdk_lower_1" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_lower_2_collision" mesh="c_rdk_lower_2" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_lower_3_collision" mesh="c_rdk_lower_3" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_lower_4_collision" mesh="c_rdk_lower_4" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_lower_5_collision" mesh="c_rdk_lower_5" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_lower_6_collision" mesh="c_rdk_lower_6" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_lower_7_collision" mesh="c_rdk_lower_7" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_lower_8_collision" mesh="c_rdk_lower_8" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_lower_9_collision" mesh="c_rdk_lower_9" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_lower_10_collision" mesh="c_rdk_lower_10" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_lower_11_collision" mesh="c_rdk_lower_11" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="head_roll_ground_collision" mesh="c_rdk_upper_0" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_upper_1_collision" mesh="c_rdk_upper_1" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_upper_2_collision" mesh="c_rdk_upper_2" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_upper_3_collision" mesh="c_rdk_upper_3" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_upper_4_collision" mesh="c_rdk_upper_4" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_upper_5_collision" mesh="c_rdk_upper_5" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_upper_6_collision" mesh="c_rdk_upper_6" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_upper_7_collision" mesh="c_rdk_upper_7" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_upper_8_collision" mesh="c_rdk_upper_8" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_upper_9_collision" mesh="c_rdk_upper_9" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_upper_10_collision" mesh="c_rdk_upper_10" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_upper_11_collision" mesh="c_rdk_upper_11" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_crown_collision" mesh="c_rdk_crown_0" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_rear_collision" mesh="c_rdk_rear_0" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_insert_collision" mesh="c_rdk_insert_0" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="head_roll_full_face_collision" mesh="c_rdk_face_0" density="0" friction="1 0.005 0.0001" condim="3" />
+              <site name="mouth_tip" pos="0.0633949995 -0.0004543715 -0.0106860505" size="0.002" group="3" />
+              <body name="mouth" pos="-9.99999997475e-10 -8.8743e-05 0.000187899">
+                <inertial pos="0.0185059048614576 0.002233575286557946 -0.009509832670267336" mass="0.016" fullinertia="2.516455314152713e-05 7.861647010528231e-06 3.000558650209567e-05 7.695611229881144e-07 2.104436910041317e-06 -3.749221942877187e-07" />
+                <geom name="mouth_visual_0" type="mesh" mesh="v_mouth_2" material="body_yellow" group="5" contype="0" conaffinity="0" density="0" rgba="0 0 0 0" />
+                <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="mouth_ground_collision" mesh="c_rdk_jaw_0" density="0" friction="1 0.005 0.0001" condim="3" />
+                <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_jaw_1_collision" mesh="c_rdk_jaw_1" density="0" friction="1 0.005 0.0001" condim="3" />
+                <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_jaw_2_collision" mesh="c_rdk_jaw_2" density="0" friction="1 0.005 0.0001" condim="3" />
+                <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_jaw_3_collision" mesh="c_rdk_jaw_3" density="0" friction="1 0.005 0.0001" condim="3" />
+                <geom name="visual_p_mouth_01" type="mesh" mesh="cad63_p_mouth_01" group="2" contype="0" conaffinity="0" rgba="1 0.819607843 0 1" density="0" />
+                <geom name="visual_p_mouth_02" type="mesh" mesh="cad63_p_mouth_02" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+              </body>
+              <body name="camera" pos="0.0605025470762 -8.87425725818e-05 0.0125754098033" />
+              <body name="tof" pos="0.0595681301868 -0.000466955611438 0.0481417528539" />
+              <geom name="visual_p_head_roll_01" type="mesh" mesh="cad63_p_head_roll_01" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+              <geom name="visual_p_head_roll_02" type="mesh" mesh="cad63_p_head_roll_02" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+              <geom name="visual_p_head_roll_03" type="mesh" mesh="cad63_p_head_roll_03" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+              <geom name="visual_p_head_roll_04" type="mesh" mesh="cad63_p_head_roll_04" group="2" contype="0" conaffinity="0" rgba="1 0.819607843 0 1" density="0" />
+              <geom name="visual_p_head_roll_05" type="mesh" mesh="cad63_p_head_roll_05" group="2" contype="0" conaffinity="0" rgba="0.062745098 0.211764706 0.407843137 1" density="0" />
+              <geom name="visual_p_head_roll_06" type="mesh" mesh="cad63_p_head_roll_06" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+              <geom name="visual_p_head_roll_07" type="mesh" mesh="cad63_p_head_roll_07" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+              <geom name="visual_p_head_roll_servo_bearing" type="mesh" mesh="cad63_p_head_roll_servo_bearing" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+              <geom name="visual_p_head_roll_08" type="mesh" mesh="cad63_p_head_roll_08" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+              <geom name="visual_p_head_roll_09" type="mesh" mesh="cad63_p_head_roll_09" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+              <geom name="visual_p_head_roll_12" type="mesh" mesh="cad63_p_head_roll_12" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+              <geom name="visual_p_head_roll_x5_carrier" type="mesh" mesh="cad63_p_head_roll_x5_carrier" group="2" contype="0" conaffinity="0" rgba="0.13 0.42 0.23 1" density="0" />
+              <geom name="visual_p_head_roll_x5_core" type="mesh" mesh="cad63_p_head_roll_x5_core" group="2" contype="0" conaffinity="0" rgba="0.08 0.33 0.25 1" density="0" />
+              <geom name="visual_cad63_head_side_insert" type="mesh" mesh="cad63_head_side_insert" group="2" contype="0" conaffinity="0" rgba="0.42 0.45 0.49 1" density="0" />
+              <geom name="visual_cad63_head_top_crown" type="mesh" mesh="cad63_head_top_crown" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+              <geom name="visual_cad63_head_top_rear" type="mesh" mesh="cad63_head_top_rear" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+            </body>
+            <geom name="visual_p_head_yaw_01" type="mesh" mesh="cad63_p_head_yaw_01" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+            <geom name="visual_p_head_yaw_02" type="mesh" mesh="cad63_p_head_yaw_02" group="2" contype="0" conaffinity="0" rgba="1 0.819607843 0 1" density="0" />
+            <geom name="visual_p_head_yaw_03" type="mesh" mesh="cad63_p_head_yaw_03" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+            <geom name="visual_p_head_yaw_04" type="mesh" mesh="cad63_p_head_yaw_04" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+          </body>
+          <geom name="visual_p_neck_pitch_01" type="mesh" mesh="cad63_p_neck_pitch_01" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+          <geom name="visual_p_neck_pitch_02" type="mesh" mesh="cad63_p_neck_pitch_02" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+          <geom name="visual_p_neck_pitch_03" type="mesh" mesh="cad63_p_neck_pitch_03" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+        </body>
+        <geom name="visual_p_head_pitch_01" type="mesh" mesh="cad63_p_head_pitch_01" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+        <geom name="visual_p_head_pitch_02" type="mesh" mesh="cad63_p_head_pitch_02" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+        <geom name="visual_p_head_pitch_03" type="mesh" mesh="cad63_p_head_pitch_03" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+      </body>
+      <body name="right_hip_yaw" pos="0 -0.017497512 -0.003806337320">
+        <inertial pos="-0.0003533816705157042 -6.844484350764288e-06 -0.0135360119731841" mass="0.02722" fullinertia="2.900300271888581e-06 4.540667430695961e-06 3.131055685280429e-06 -4.707871336844016e-10 -2.426494399345172e-08 8.410690905926481e-10" />
+        <joint name="right_hip_yaw" type="hinge" axis="-0 -0 -1" range="-0.5235987755982988 0.3490658503988659" limited="true" armature="0.000646120906221" damping="0.00342827127947" frictionloss="0.0132018233334" />
+        <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="right_hip_yaw_full_0_servo_collision" mesh="c_right_hip_yaw__01" density="0" friction="1 0.005 0.0001" condim="3" />
+        <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="right_hip_yaw_full_1_collision" mesh="c_right_hip_yaw__02" density="0" friction="1 0.005 0.0001" condim="3" />
+        <body name="right_hip_roll" pos="0.000162453 0 -0.0118174">
+          <inertial pos="0.005217667873326683 -0.01957106482153259 -0.001712123988085651" mass="0.0096" fullinertia="2.162938108834692e-06 2.393774272648412e-06 4.015388207289178e-06 4.996513828257196e-07 4.366804892898813e-08 -1.432764141120479e-07" />
+          <joint name="right_hip_roll" type="hinge" axis="1 0 0" range="-0.4537856055185257 0.69813170079773179" limited="true" armature="0.000646120906221" damping="0.00342827127947" frictionloss="0.0132018233334" />
+          <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="right_hip_roll_ground_collision" mesh="c_right_hip_roll__01" density="0" friction="1 0.005 0.0001" condim="3" />
+          <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="right_hip_roll_full_1_collision" mesh="c_right_hip_roll__02" density="0" friction="1 0.005 0.0001" condim="3" />
+          <body name="right_hip_pitch" pos="0 -0.037537648 0">
+            <inertial pos="-0.01951837350883119 -0.00320371716596039 -0.01048805707059963" mass="0.05722" fullinertia="1.718623031515445e-05 2.347510901953417e-05 2.166016220044848e-05 3.277223276495989e-07 -7.313127725439083e-06 2.651520425706735e-07" />
+            <joint name="right_hip_pitch" type="hinge" axis="-0 -1 -0" range="-0.75049157835756175 1.9198621771937625" limited="true" armature="0.000646120906221" damping="0.00342827127947" frictionloss="0.0132018233334" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="right_hip_pitch_full_0_servo_collision" mesh="c_right_hip_pitch__01" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="right_hip_pitch_full_1_servo_collision" mesh="c_right_hip_pitch__02" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="right_hip_pitch_full_2_collision" mesh="c_right_hip_pitch__03" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="right_hip_pitch_full_3_collision" mesh="c_right_hip_pitch__04" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="right_hip_pitch_full_4_collision" mesh="c_rdk_right_guard_0" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_right_guard_1_collision" mesh="c_rdk_right_guard_1" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_right_guard_2_collision" mesh="c_rdk_right_guard_2" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_right_guard_3_collision" mesh="c_rdk_right_guard_3" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_right_guard_4_collision" mesh="c_rdk_right_guard_4" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_right_guard_5_collision" mesh="c_rdk_right_guard_5" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_right_guard_6_collision" mesh="c_rdk_right_guard_6" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_right_guard_7_collision" mesh="c_rdk_right_guard_7" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_right_guard_8_collision" mesh="c_rdk_right_guard_8" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_right_guard_9_collision" mesh="c_rdk_right_guard_9" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_right_guard_10_collision" mesh="c_rdk_right_guard_10" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_right_guard_11_collision" mesh="c_rdk_right_guard_11" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_right_guard_12_collision" mesh="c_rdk_right_guard_12" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_right_guard_13_collision" mesh="c_rdk_right_guard_13" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_right_guard_14_collision" mesh="c_rdk_right_guard_14" density="0" friction="1 0.005 0.0001" condim="3" />
+            <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="rdk_right_guard_15_collision" mesh="c_rdk_right_guard_15" density="0" friction="1 0.005 0.0001" condim="3" />
+            <body name="right_knee" pos="-0.035782862 -0.00281 -0.022004439">
+              <inertial pos="0.005448484687268538 0.008034065112728259 -0.03092565288780336" mass="0.02954" fullinertia="6.933442470832174e-06 4.868619155646971e-06 4.41882915009355e-06 -7.488086647309616e-08 4.581881754580575e-07 4.256262811548094e-07" />
+              <joint name="right_knee" type="hinge" axis="0 1 0" range="-1.2915436464758039 1.2217304763960306" limited="true" armature="0.000646120906221" damping="0.00342827127947" frictionloss="0.0132018233334" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="right_knee_full_0_servo_collision" mesh="c_right_knee__01" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="right_knee_full_1_collision" mesh="c_right_knee__02" density="0" friction="1 0.005 0.0001" condim="3" />
+              <geom type="mesh" group="3" contype="2" conaffinity="2" rgba="0.7 0.72 0.73 0.3" name="right_knee_self_collision_0" mesh="c_right_knee__03" density="0" friction="1 0.005 0.0001" condim="3" />
+              <body name="right_ankle" pos="0 0.008009991 -0.042000005">
+                <inertial pos="0.009702820691736684 0.001022578413259188 -0.01512915411372842" mass="0.0291" fullinertia="7.801979434032176e-06 9.900484377239947e-06 1.533883450605658e-05 3.122565433994916e-08 1.272787023214836e-07 3.3413523726447e-07" />
+                <joint name="right_ankle" type="hinge" axis="-0 -1 -0" range="-1.2217304764 1.44862327916" limited="true" armature="0.000646120906221" damping="0.00342827127947" frictionloss="0.0132018233334" />
+                <geom type="mesh" group="3" contype="0" conaffinity="0" rgba="0.7 0.72 0.73 0.3" name="right_ankle_full_1_collision" mesh="c_right_ankle__02" density="0" friction="1 0.005 0.0001" condim="3" />
+                <body name="right_foot" pos="0 2.84217094304e-17 -0.0239267332801" quat="0.9991067408 -0.0422577861171 0 0">
+                  <site name="right_foot" type="sphere" size="0.002" pos="0 0 0" group="3" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="right_foot_collision" mesh="c_rdk_right_foot_pad" density="0" friction="1 0.005 0.0001" condim="3" pos="0 -0.00202037522258481 0.0238412803644531" quat="0.9991067408 0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="right_foot_upper_collision" mesh="c_rdk_right_foot_plate" density="0" friction="1 0.005 0.0001" condim="3" pos="0 -0.00202037522258481 0.0238412803644531" quat="0.9991067408 0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_right_foot_neg_wall_0_collision" mesh="c_rdk_right_foot_neg_wall_0" density="0" friction="1 0.005 0.0001" condim="3" pos="0 -0.00202037522258481 0.0238412803644531" quat="0.9991067408 0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_right_foot_neg_wall_1_collision" mesh="c_rdk_right_foot_neg_wall_1" density="0" friction="1 0.005 0.0001" condim="3" pos="0 -0.00202037522258481 0.0238412803644531" quat="0.9991067408 0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_right_foot_neg_wall_2_collision" mesh="c_rdk_right_foot_neg_wall_2" density="0" friction="1 0.005 0.0001" condim="3" pos="0 -0.00202037522258481 0.0238412803644531" quat="0.9991067408 0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_right_foot_neg_wall_3_collision" mesh="c_rdk_right_foot_neg_wall_3" density="0" friction="1 0.005 0.0001" condim="3" pos="0 -0.00202037522258481 0.0238412803644531" quat="0.9991067408 0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_right_foot_neg_ear_collision" mesh="c_rdk_right_foot_neg_ear" density="0" friction="1 0.005 0.0001" condim="3" pos="0 -0.00202037522258481 0.0238412803644531" quat="0.9991067408 0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_right_foot_pos_wall_0_collision" mesh="c_rdk_right_foot_pos_wall_0" density="0" friction="1 0.005 0.0001" condim="3" pos="0 -0.00202037522258481 0.0238412803644531" quat="0.9991067408 0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_right_foot_pos_wall_1_collision" mesh="c_rdk_right_foot_pos_wall_1" density="0" friction="1 0.005 0.0001" condim="3" pos="0 -0.00202037522258481 0.0238412803644531" quat="0.9991067408 0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_right_foot_pos_wall_2_collision" mesh="c_rdk_right_foot_pos_wall_2" density="0" friction="1 0.005 0.0001" condim="3" pos="0 -0.00202037522258481 0.0238412803644531" quat="0.9991067408 0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_right_foot_pos_wall_3_collision" mesh="c_rdk_right_foot_pos_wall_3" density="0" friction="1 0.005 0.0001" condim="3" pos="0 -0.00202037522258481 0.0238412803644531" quat="0.9991067408 0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_right_foot_pos_ear_collision" mesh="c_rdk_right_foot_pos_ear" density="0" friction="1 0.005 0.0001" condim="3" pos="0 -0.00202037522258481 0.0238412803644531" quat="0.9991067408 0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_right_foot_rear_collision" mesh="c_rdk_right_foot_rear" density="0" friction="1 0.005 0.0001" condim="3" pos="0 -0.00202037522258481 0.0238412803644531" quat="0.9991067408 0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_right_foot_rear_rib_collision" mesh="c_rdk_right_foot_rear_rib" density="0" friction="1 0.005 0.0001" condim="3" pos="0 -0.00202037522258481 0.0238412803644531" quat="0.9991067408 0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_right_foot_middle_rib_collision" mesh="c_rdk_right_foot_middle_rib" density="0" friction="1 0.005 0.0001" condim="3" pos="0 -0.00202037522258481 0.0238412803644531" quat="0.9991067408 0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_right_foot_front_rib_collision" mesh="c_rdk_right_foot_front_rib" density="0" friction="1 0.005 0.0001" condim="3" pos="0 -0.00202037522258481 0.0238412803644531" quat="0.9991067408 0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_right_foot_bridge_collision" mesh="c_rdk_right_foot_bridge" density="0" friction="1 0.005 0.0001" condim="3" pos="0 -0.00202037522258481 0.0238412803644531" quat="0.9991067408 0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_right_foot_front_0_collision" mesh="c_rdk_right_foot_front_0" density="0" friction="1 0.005 0.0001" condim="3" pos="0 -0.00202037522258481 0.0238412803644531" quat="0.9991067408 0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_right_foot_front_1_collision" mesh="c_rdk_right_foot_front_1" density="0" friction="1 0.005 0.0001" condim="3" pos="0 -0.00202037522258481 0.0238412803644531" quat="0.9991067408 0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_right_foot_front_2_collision" mesh="c_rdk_right_foot_front_2" density="0" friction="1 0.005 0.0001" condim="3" pos="0 -0.00202037522258481 0.0238412803644531" quat="0.9991067408 0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_right_foot_toe_01_collision" mesh="c_rdk_right_foot_toe_01" density="0" friction="1 0.005 0.0001" condim="3" pos="0 -0.00202037522258481 0.0238412803644531" quat="0.9991067408 0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_right_foot_toe_02_collision" mesh="c_rdk_right_foot_toe_02" density="0" friction="1 0.005 0.0001" condim="3" pos="0 -0.00202037522258481 0.0238412803644531" quat="0.9991067408 0.0422577861171 -0 -0" priority="1" />
+                  <geom type="mesh" group="3" contype="1" conaffinity="3" rgba="0.7 0.72 0.73 0.3" name="rdk_right_foot_toe_03_collision" mesh="c_rdk_right_foot_toe_03" density="0" friction="1 0.005 0.0001" condim="3" pos="0 -0.00202037522258481 0.0238412803644531" quat="0.9991067408 0.0422577861171 -0 -0" priority="1" />
+                </body>
+                <geom name="visual_p_right_ankle_01" type="mesh" mesh="cad63_p_right_ankle_01" group="2" contype="0" conaffinity="0" rgba="1 0.819607843 0 1" density="0" />
+                <geom name="visual_p_right_ankle_pad" type="mesh" mesh="cad63_p_right_ankle_pad" group="2" contype="0" conaffinity="0" rgba="0.18 0.19 0.2 1" density="0" />
+                <geom name="visual_p_right_ankle_02" type="mesh" mesh="cad63_p_right_ankle_02" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+                <geom name="visual_wm_right_toe_01" type="mesh" mesh="cad63_wm_right_toe_01" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+                <geom name="visual_wm_right_toe_02" type="mesh" mesh="cad63_wm_right_toe_02" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+                <geom name="visual_wm_right_toe_03" type="mesh" mesh="cad63_wm_right_toe_03" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+              </body>
+              <geom name="visual_p_right_knee_01" type="mesh" mesh="cad63_p_right_knee_01" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+              <geom name="visual_p_right_knee_02" type="mesh" mesh="cad63_p_right_knee_02" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+              <geom name="visual_p_right_knee_03" type="mesh" mesh="cad63_p_right_knee_03" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+            </body>
+            <geom name="visual_p_right_hip_pitch_01" type="mesh" mesh="cad63_p_right_hip_pitch_01" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+            <geom name="visual_p_right_hip_pitch_02" type="mesh" mesh="cad63_p_right_hip_pitch_02" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+            <geom name="visual_p_right_hip_pitch_03" type="mesh" mesh="cad63_p_right_hip_pitch_03" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+            <geom name="visual_p_right_hip_pitch_04" type="mesh" mesh="cad63_p_right_hip_pitch_04" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+            <geom name="visual_p_right_hip_pitch_05" type="mesh" mesh="cad63_p_right_hip_pitch_05" group="2" contype="0" conaffinity="0" rgba="0.062745098 0.211764706 0.407843137 1" density="0" />
+          </body>
+          <geom name="visual_p_right_hip_roll_01" type="mesh" mesh="cad63_p_right_hip_roll_01" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+          <geom name="visual_p_right_hip_roll_02" type="mesh" mesh="cad63_p_right_hip_roll_02" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+        </body>
+        <geom name="visual_p_right_hip_yaw_01" type="mesh" mesh="cad63_p_right_hip_yaw_01" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+        <geom name="visual_p_right_hip_yaw_02" type="mesh" mesh="cad63_p_right_hip_yaw_02" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+        <geom name="visual_p_right_hip_yaw_03" type="mesh" mesh="cad63_p_right_hip_yaw_03" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+        <geom name="visual_p_right_hip_yaw_04" type="mesh" mesh="cad63_p_right_hip_yaw_04" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+      </body>
+      <geom name="visual_p_trunk_base_01" type="mesh" mesh="cad63_p_trunk_base_01" group="2" contype="0" conaffinity="0" rgba="1 0.819607843 0 1" density="0" />
+      <geom name="visual_p_trunk_base_02" type="mesh" mesh="cad63_p_trunk_base_02" group="2" contype="0" conaffinity="0" rgba="0.062745098 0.211764706 0.407843137 1" density="0" />
+      <geom name="visual_wm_right_hand" type="mesh" mesh="cad63_wm_right_hand" group="2" contype="0" conaffinity="0" rgba="0.062745098 0.211764706 0.407843137 1" density="0" />
+      <geom name="visual_p_trunk_base_03" type="mesh" mesh="cad63_p_trunk_base_03" group="2" contype="0" conaffinity="0" rgba="0.062745098 0.211764706 0.407843137 1" density="0" />
+      <geom name="visual_wm_left_hand" type="mesh" mesh="cad63_wm_left_hand" group="2" contype="0" conaffinity="0" rgba="0.062745098 0.211764706 0.407843137 1" density="0" />
+      <geom name="visual_p_trunk_base_04" type="mesh" mesh="cad63_p_trunk_base_04" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+      <geom name="visual_p_trunk_base_05" type="mesh" mesh="cad63_p_trunk_base_05" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+      <geom name="visual_p_trunk_base_06" type="mesh" mesh="cad63_p_trunk_base_06" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+      <geom name="visual_p_trunk_base_07" type="mesh" mesh="cad63_p_trunk_base_07" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+      <geom name="visual_p_trunk_base_08" type="mesh" mesh="cad63_p_trunk_base_08" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+      <geom name="visual_p_trunk_base_09" type="mesh" mesh="cad63_p_trunk_base_09" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+      <geom name="visual_p_trunk_base_10" type="mesh" mesh="cad63_p_trunk_base_10" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+      <geom name="visual_p_trunk_base_11" type="mesh" mesh="cad63_p_trunk_base_11" group="2" contype="0" conaffinity="0" rgba="0.055 0.06 0.065 1" density="0" />
+      <geom name="visual_wm_right_finger_01" type="mesh" mesh="cad63_wm_right_finger_01" group="2" contype="0" conaffinity="0" rgba="1 0.62396 0.022174 1" density="0" />
+      <geom name="visual_wm_right_finger_02" type="mesh" mesh="cad63_wm_right_finger_02" group="2" contype="0" conaffinity="0" rgba="1 0.62396 0.022174 1" density="0" />
+      <geom name="visual_wm_right_finger_03" type="mesh" mesh="cad63_wm_right_finger_03" group="2" contype="0" conaffinity="0" rgba="1 0.62396 0.022174 1" density="0" />
+      <geom name="visual_wm_left_finger_01" type="mesh" mesh="cad63_wm_left_finger_01" group="2" contype="0" conaffinity="0" rgba="1 0.62396 0.022174 1" density="0" />
+      <geom name="visual_wm_left_finger_02" type="mesh" mesh="cad63_wm_left_finger_02" group="2" contype="0" conaffinity="0" rgba="1 0.62396 0.022174 1" density="0" />
+      <geom name="visual_wm_left_finger_03" type="mesh" mesh="cad63_wm_left_finger_03" group="2" contype="0" conaffinity="0" rgba="1 0.62396 0.022174 1" density="0" />
+      <geom name="visual_wm_right_shoulder_ring" type="mesh" mesh="cad63_wm_right_shoulder_ring" group="2" contype="0" conaffinity="0" rgba="1 0.62396 0.022174 1" density="0" />
+      <geom name="visual_wm_left_shoulder_ring" type="mesh" mesh="cad63_wm_left_shoulder_ring" group="2" contype="0" conaffinity="0" rgba="1 0.62396 0.022174 1" density="0" />
+      <geom name="rdk_back_horn_base_collision" type="mesh" mesh="c_rdk_back_horn_base" group="3" contype="0" conaffinity="0" density="0" friction="1 0.005 0.0001" condim="3" />
+      <geom name="rdk_back_horn_neck_collision" type="mesh" mesh="c_rdk_back_horn_neck" group="3" contype="0" conaffinity="0" density="0" friction="1 0.005 0.0001" condim="3" />
+      <geom name="rdk_back_horn_cap_collision" type="mesh" mesh="c_rdk_back_horn_cap" group="3" contype="0" conaffinity="0" density="0" friction="1 0.005 0.0001" condim="3" />
+      <geom name="visual_wm_back_horn" type="mesh" mesh="cad63_wm_back_horn" group="2" contype="0" conaffinity="0" rgba="1 0.62396 0.022174 1" density="0" />
+    </body>
+  </worldbody>
+  <compiler angle="radian" meshdir="../meshes" autolimits="true" inertiafromgeom="false" fusestatic="false" />
+  <option timestep="0.005" integrator="implicitfast" />
+  <actuator>
+    <position name="left_hip_yaw" joint="left_hip_yaw" kp="50" ctrlrange="-10 10" forcerange="-1.22359296086 1.22359296086" />
+    <position name="left_hip_roll" joint="left_hip_roll" kp="50" ctrlrange="-10 10" forcerange="-1.22359296086 1.22359296086" />
+    <position name="left_hip_pitch" joint="left_hip_pitch" kp="50" ctrlrange="-10 10" forcerange="-1.22359296086 1.22359296086" />
+    <position name="left_knee" joint="left_knee" kp="50" ctrlrange="-10 10" forcerange="-1.22359296086 1.22359296086" />
+    <position name="left_ankle" joint="left_ankle" kp="50" ctrlrange="-10 10" forcerange="-1.22359296086 1.22359296086" />
+    <position name="neck_pitch" joint="neck_pitch" kp="50" ctrlrange="-10 10" forcerange="-1.22359296086 1.22359296086" />
+    <position name="head_pitch" joint="head_pitch" kp="50" ctrlrange="-10 10" forcerange="-1.22359296086 1.22359296086" />
+    <position name="head_yaw" joint="head_yaw" kp="50" ctrlrange="-10 10" forcerange="-1.22359296086 1.22359296086" />
+    <position name="head_roll" joint="head_roll" kp="50" ctrlrange="-10 10" forcerange="-1.22359296086 1.22359296086" />
+    <position name="right_hip_yaw" joint="right_hip_yaw" kp="50" ctrlrange="-10 10" forcerange="-1.22359296086 1.22359296086" />
+    <position name="right_hip_roll" joint="right_hip_roll" kp="50" ctrlrange="-10 10" forcerange="-1.22359296086 1.22359296086" />
+    <position name="right_hip_pitch" joint="right_hip_pitch" kp="50" ctrlrange="-10 10" forcerange="-1.22359296086 1.22359296086" />
+    <position name="right_knee" joint="right_knee" kp="50" ctrlrange="-10 10" forcerange="-1.22359296086 1.22359296086" />
+    <position name="right_ankle" joint="right_ankle" kp="50" ctrlrange="-10 10" forcerange="-1.22359296086 1.22359296086" />
+  </actuator>
+  <sensor>
+    <framequat name="orientation" objtype="site" objname="imu" />
+    <gyro name="angular-velocity" site="imu" />
+    <gyro name="imu_ang_vel" site="imu" />
+    <velocimeter name="imu_lin_vel" site="imu" />
+    <accelerometer name="imu_accel" site="imu" />
+    <subtreeangmom name="root_angmom" body="trunk_base" />
+  </sensor>
+</mujoco>
