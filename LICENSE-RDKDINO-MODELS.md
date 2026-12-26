@@ -24,7 +24,7 @@ See [LICENSE](LICENSE).
 When sharing these files or adaptations of them (for example decimated,
 converted, or remixed meshes):
 
-- Credit **Hiwonder** and link to https://github.com/Hiwonder/rdkdino_rl
+- Credit **Hiwonder** and link to https://github.com/Hiwonder/rdk-dino_rl
 - Include a link to the CC BY-NC-SA 4.0 license
 - Indicate any changes you made
 - Distribute adaptations under the same CC BY-NC-SA 4.0 license (ShareAlike)

@@ -11,7 +11,7 @@
 [![Online Simulator](https://img.shields.io/badge/Browser%20Sim-Try%20Live%20Demo-brightgreen.svg)](https://wonderrl.hiwonder.com/WonderDuck/Simulator/)
 [![Main Repo](https://img.shields.io/badge/Robot%20Runtime-Hiwonder%2Frdk--dino-black.svg)](https://github.com/Hiwonder/rdk-dino)
 
-[**Try Live Browser Simulator**](https://wonderrl.hiwonder.com/WonderDuck/Simulator/) · [**Main Robot Repo**](https://github.com/Hiwonder/rdk-dino) · [**RDK-Dino Studio**](https://github.com/Hiwonder/rdk-dino_studio) · [**Gitee Mirror**](https://gitee.com/hiwonder_official/rdkdino_rl) · [**Community Forum**](https://forum.hiwonder.com/)
+[**Try Live Browser Simulator**](https://wonderrl.hiwonder.com/WonderDuck/Simulator/) · [**Main Robot Repo**](https://github.com/Hiwonder/rdk-dino) · [**RDK-Dino Studio**](https://github.com/Hiwonder/rdk-dino_studio) · [**Gitee Mirror**](https://gitee.com/hiwonder_official/rdk-dino_rl) · [**Community Forum**](https://forum.hiwonder.com/)
 
 **English** | [简体中文](README.zh-CN.md)
 
@@ -62,7 +62,7 @@ Policies trained in this repository run directly at `50 Hz` on physical **RDK-Di
 
 | Component | Repository / Link | Role |
 | :--- | :--- | :--- |
-| **RL Training Stack** | **[Hiwonder/rdkdino_rl](https://github.com/Hiwonder/rdkdino_rl)** *(this repo)* | MuJoCo Warp PPO training (`mjlab` + `rsl_rl`), RDK-Dino MJCF/meshes, BAM actuator physics & ONNX export |
+| **RL Training Stack** | **[Hiwonder/rdk-dino_rl](https://github.com/Hiwonder/rdk-dino_rl)** *(this repo)* | MuJoCo Warp PPO training (`mjlab` + `rsl_rl`), RDK-Dino MJCF/meshes, BAM actuator physics & ONNX export |
 | **Web Console (Studio)** | **[Hiwonder/rdk-dino_studio](https://github.com/Hiwonder/rdk-dino_studio)** | Upload your exported `.onnx` policy into Model Management on the physical robot (`:8090`) |
 | **Onboard Control Runtime** | **[Hiwonder/rdk-dino](https://github.com/Hiwonder/rdk-dino)** | Rust real-time runtime (`robotd`) executing exported `.onnx` policies at `50 Hz` on RDK X5 |
 | **Online Browser Simulator** | **[wonderrl.hiwonder.com](https://wonderrl.hiwonder.com/WonderDuck/Simulator/)** | Zero-install browser sandbox for quick try-out of bipedal RL policies |
@@ -74,8 +74,8 @@ Policies trained in this repository run directly at `50 Hz` on physical **RDK-Di
 Install `uv` and use a CUDA-capable NVIDIA GPU (RTX 3060 or better recommended for local parallel training). The project targets Python 3.12 ([uv installation guide](https://docs.astral.sh/uv/getting-started/installation/)).
 
 ```bash
-git clone https://github.com/Hiwonder/rdkdino_rl.git
-cd rdkdino_rl
+git clone https://github.com/Hiwonder/rdk-dino_rl.git
+cd rdk-dino_rl
 uv sync --locked
 uv run list-envs
 ```
@@ -167,7 +167,7 @@ Once your exported `.onnx` policy performs reliably in `rdk_dino_web_replay.py`,
 
 - **Main Robot Runtime**: [Hiwonder/rdk-dino](https://github.com/Hiwonder/rdk-dino)
 - **Web Console (Studio)**: [Hiwonder/rdk-dino_studio](https://github.com/Hiwonder/rdk-dino_studio)
-- **Gitee Mirror**: https://gitee.com/hiwonder_official/rdkdino_rl
+- **Gitee Mirror**: https://gitee.com/hiwonder_official/rdk-dino_rl
 - **Community Forum**: https://forum.hiwonder.com/
 
 ## License

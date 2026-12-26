@@ -11,7 +11,7 @@
 [![Online Simulator](https://img.shields.io/badge/在线仿真器-立即体验-brightgreen.svg)](https://wonderrl.hiwonder.com/WonderDuck/Simulator/)
 [![Main Repo](https://img.shields.io/badge/板端主仓-Hiwonder%2Frdk--dino-black.svg)](https://github.com/Hiwonder/rdk-dino)
 
-[**体验在线浏览器仿真器**](https://wonderrl.hiwonder.com/WonderDuck/Simulator/) · [**板端主仓库**](https://github.com/Hiwonder/rdk-dino) · [**RDK-Dino Studio**](https://github.com/Hiwonder/rdk-dino_studio) · [**Gitee 国内镜像**](https://gitee.com/hiwonder_official/rdkdino_rl) · [**中文社区**](https://forum.hiwonder.com.cn/)
+[**体验在线浏览器仿真器**](https://wonderrl.hiwonder.com/WonderDuck/Simulator/) · [**板端主仓库**](https://github.com/Hiwonder/rdk-dino) · [**RDK-Dino Studio**](https://github.com/Hiwonder/rdk-dino_studio) · [**Gitee 国内镜像**](https://gitee.com/hiwonder_official/rdk-dino_rl) · [**中文社区**](https://forum.hiwonder.com.cn/)
 
 [English](README.md) | **简体中文**
 
@@ -62,7 +62,7 @@ RDK-Dino RL 为 Hiwonder（幻尔科技）的 **RDK-Dino** 15 自由度双足恐
 
 | 组件 | 仓库 / 入口 | 职责定位 |
 | :--- | :--- | :--- |
-| **强化学习训练工程** | **[Hiwonder/rdkdino_rl](https://github.com/Hiwonder/rdkdino_rl)** *（本仓库）* | MuJoCo Warp PPO 训练（`mjlab` + `rsl_rl`）、RDK-Dino MJCF/网格、BAM 执行器建模与 ONNX 导出 |
+| **强化学习训练工程** | **[Hiwonder/rdk-dino_rl](https://github.com/Hiwonder/rdk-dino_rl)** *（本仓库）* | MuJoCo Warp PPO 训练（`mjlab` + `rsl_rl`）、RDK-Dino MJCF/网格、BAM 执行器建模与 ONNX 导出 |
 | **Web 控制台 (Studio)** | **[Hiwonder/rdk-dino_studio](https://github.com/Hiwonder/rdk-dino_studio)** | 在 `:8090` 控制台「模型管理」中直接上传导出的 `.onnx` 策略并下发真机 |
 | **板端主控运行时** | **[Hiwonder/rdk-dino](https://github.com/Hiwonder/rdk-dino)** | Rust 实时控制程序（`robotd`）在 RDK X5 上以 `50 Hz` 执行 ONNX 策略 |
 | **在线浏览器仿真器** | **[wonderrl.hiwonder.com](https://wonderrl.hiwonder.com/WonderDuck/Simulator/)** | 免安装浏览器快速体验双足 RL 动作策略 |
@@ -74,8 +74,8 @@ RDK-Dino RL 为 Hiwonder（幻尔科技）的 **RDK-Dino** 15 自由度双足恐
 安装 `uv`，并使用支持 CUDA 的 NVIDIA GPU（本地并发训练推荐 RTX 3060 及以上）进行训练。项目使用 Python 3.12（[uv 安装指南](https://docs.astral.sh/uv/getting-started/installation/)）。
 
 ```bash
-git clone https://github.com/Hiwonder/rdkdino_rl.git
-cd rdkdino_rl
+git clone https://github.com/Hiwonder/rdk-dino_rl.git
+cd rdk-dino_rl
 uv sync --locked
 uv run list-envs
 ```
@@ -167,7 +167,7 @@ uv run scripts/rdk_dino_web_replay.py --policy /path/to/walking.onnx
 
 - **板端主控仓库**：[Hiwonder/rdk-dino](https://github.com/Hiwonder/rdk-dino)
 - **Web 控制台**：[Hiwonder/rdk-dino_studio](https://github.com/Hiwonder/rdk-dino_studio)
-- **Gitee 国内镜像**：https://gitee.com/hiwonder_official/rdkdino_rl
+- **Gitee 国内镜像**：https://gitee.com/hiwonder_official/rdk-dino_rl
 - **中文交流社区**：[Hiwonder 中文社区](https://forum.hiwonder.com.cn/)
 
 ## 许可证
