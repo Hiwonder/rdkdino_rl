@@ -8,10 +8,10 @@
 
 [![License: Apache-2.0](https://img.shields.io/badge/Code-Apache--2.0-blue.svg)](LICENSE)
 [![Models: CC BY-NC-SA 4.0](https://img.shields.io/badge/Models-CC%20BY--NC--SA%204.0-orange.svg)](LICENSE-RDKDINO-MODELS.md)
-[![Online Simulator](https://img.shields.io/badge/在线仿真器-立即体验-brightgreen.svg)](https://wonderrl.hiwonder.com/WonderDuck/Simulator/)
+[![Online Simulator](https://img.shields.io/badge/在线仿真器-立即体验-brightgreen.svg)](https://wonderrl.hiwonder.com.cn/RDKDino/Simulator/)
 [![Main Repo](https://img.shields.io/badge/板端主仓-Hiwonder%2Frdk--dino-black.svg)](https://github.com/Hiwonder/rdk-dino)
 
-[**体验在线浏览器仿真器**](https://wonderrl.hiwonder.com/WonderDuck/Simulator/) · [**板端主仓库**](https://github.com/Hiwonder/rdk-dino) · [**RDK-Dino Studio**](https://github.com/Hiwonder/rdk-dino_studio) · [**Gitee 国内镜像**](https://gitee.com/hiwonder_official/rdk-dino_rl) · [**中文社区**](https://forum.hiwonder.com.cn/)
+[**体验在线浏览器仿真器**](https://wonderrl.hiwonder.com.cn/RDKDino/Simulator/) · [**板端主仓库**](https://github.com/Hiwonder/rdk-dino) · [**RDK-Dino Studio**](https://github.com/Hiwonder/rdk-dino_studio) · [**Gitee 国内镜像**](https://gitee.com/hiwonder_official/rdk-dino_rl) · [**中文社区**](https://forum.hiwonder.com.cn/)
 
 [English](README.md) | **简体中文**
 
@@ -65,7 +65,7 @@ RDK-Dino RL 为 Hiwonder（幻尔科技）的 **RDK-Dino** 15 自由度双足恐
 | **强化学习训练工程** | **[Hiwonder/rdk-dino_rl](https://github.com/Hiwonder/rdk-dino_rl)** *（本仓库）* | MuJoCo Warp PPO 训练（`mjlab` + `rsl_rl`）、RDK-Dino MJCF/网格、BAM 执行器建模与 ONNX 导出 |
 | **Web 控制台 (Studio)** | **[Hiwonder/rdk-dino_studio](https://github.com/Hiwonder/rdk-dino_studio)** | 在 `:8090` 控制台「模型管理」中直接上传导出的 `.onnx` 策略并下发真机 |
 | **板端主控运行时** | **[Hiwonder/rdk-dino](https://github.com/Hiwonder/rdk-dino)** | Rust 实时控制程序（`robotd`）在 RDK X5 上以 `50 Hz` 执行 ONNX 策略 |
-| **在线浏览器仿真器** | **[wonderrl.hiwonder.com](https://wonderrl.hiwonder.com/WonderDuck/Simulator/)** | 免安装浏览器快速体验双足 RL 动作策略 |
+| **在线浏览器仿真器** | **[wonderrl.hiwonder.com.cn](https://wonderrl.hiwonder.com.cn/RDKDino/Simulator/)** | 免安装浏览器快速体验双足 RL 动作策略 |
 
 ---
 
@@ -111,11 +111,11 @@ uv run scripts/export.py Mjlab-Velocity-Flat-RDK_Dino \
 
 ### CPU MuJoCo 与 ONNX 网页回放
 
-- **在线推理演示**：https://wonderrl.hiwonder.com/WonderDuck/Simulator/
+- **在线推理演示**：https://wonderrl.hiwonder.com.cn/RDKDino/Simulator/
 
 <div align="center">
-  <a href="https://wonderrl.hiwonder.com/WonderDuck/Simulator/">
-    <img src="./docs/media/simulator-arena-en.jpg" alt="浏览器仿真器 3D 物理场" width="84%" />
+  <a href="https://wonderrl.hiwonder.com.cn/RDKDino/Simulator/">
+    <img src="./docs/media/simulator-arena-zh.jpg" alt="RDK-Dino 浏览器仿真器 3D 物理场" width="84%" />
   </a>
 </div>
 
